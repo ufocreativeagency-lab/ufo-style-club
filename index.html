@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="نادي المونتاج بكلود: ستايلات مونتاج جاهزة لعيادات الأسنان والتجميل، كل ستايل بفيديو وشرح وبرومبتين. by Mohamed Naaomy.">
+<meta property="og:title" content="UFO Style Club · نادي المونتاج بكلود">
+<meta property="og:description" content="ستايلات مونتاج جاهزة بالبرومبت. مجاناً لفترة محدودة.">
+<meta property="og:image" content="https://club.ufoca.com/media/naaomy-banner.jpg">
+<meta property="og:url" content="https://club.ufoca.com/">
+<meta name="twitter:card" content="summary_large_image">
+<title>UFO Style Club</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Inter:wght@500;700;800;900&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a single narrow white column (~720px) like a guide sheet: a thin brand bar, huge black headlines with the second line in UFO amber, a 3-up reel grid, numbered steps, a mono-timed timeline and dark prompt boxes. Deliberate single light look. */
+:root{
+  --bg:#ffffff; --ink:#0e0e0e; --body:#333333; --muted:#8a8a8a; --line:#ececec; --soft:#f6f5f3;
+  --accent:#e0900a; --dark:#111111; --dark2:#1a1a1a; --darkfg:#e8e8e8;
+  --ar:"Rubik","Inter",system-ui,sans-serif; --lat:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font:400 16.5px/1.55 var(--ar);direction:rtl}
+a{color:inherit}
+.bar{border-bottom:1px solid var(--line)}
+.bar .in{max-width:760px;margin:0 auto;padding-block:14px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;direction:ltr;font:800 17px var(--lat);color:var(--ink);letter-spacing:-.4px}
+.logo i{width:24px;height:24px;border-radius:6px;background:var(--ink);color:#ffc83d;display:grid;place-items:center;font:900 9px var(--lat);font-style:normal}
+.logo em{font-style:normal;color:var(--accent)}
+.by{font:500 13px var(--lat);color:var(--muted);direction:ltr}
+.wrap{max-width:760px;margin:0 auto;padding-block:36px 80px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.banner{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;margin:0 0 26px;box-shadow:0 20px 50px rgba(20,12,36,.18);background:#1a1026}
+.hero{position:relative;container-type:inline-size;margin:0 0 26px}
+.hero .banner{margin:0}
+.hero::after{content:'';position:absolute;inset:0;border-radius:20px;background:linear-gradient(90deg,rgba(14,8,26,.88) 0%,rgba(14,8,26,.7) 34%,rgba(14,8,26,0) 55%);pointer-events:none}
+.offer{z-index:1}
+.offer{position:absolute;left:4.5cqw;top:6cqw;width:40cqw;direction:rtl;text-align:right;display:flex;flex-direction:column;align-items:flex-start;gap:1.3cqw;color:#fff}
+.offer .tagf{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);font:700 2.3cqw var(--ar);padding:.9cqw 2.2cqw;border-radius:999px}
+.offer .pr{display:flex;align-items:baseline;gap:1.6cqw;direction:ltr;font-family:var(--lat)}
+.offer .pr s{font:700 5.2cqw var(--lat);color:rgba(255,255,255,.55);text-decoration-thickness:.5cqw;text-decoration-color:#ff5a4e}
+.offer .pr b.free{font:900 10cqw/1 var(--ar)}
+.offer .pr b{font:900 13cqw/.9 var(--lat);color:var(--accent);text-shadow:0 1cqw 4cqw rgba(224,144,10,.35)}
+.offer .pr i{font:500 2.6cqw var(--ar);font-style:normal;color:rgba(255,255,255,.8)}
+.offer .for{font:800 3.4cqw/1.2 var(--ar)}
+.offer .seats{width:100%;margin-top:.6cqw}
+.offer .bar{height:1.3cqw;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.offer .bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),#ffcf6b)}
+.offer .seats small{display:block;margin-top:.9cqw;font:600 2.3cqw var(--ar);color:rgba(255,255,255,.85)}
+.offer .btn{font-size:2.9cqw;padding:1.6cqw 3.2cqw;border-radius:1.6cqw;margin-top:.8cqw}
+@container (max-width:520px){.offer{top:5cqw;gap:1.8cqw;width:44cqw}.offer .tagf{font-size:3.1cqw}.offer .pr i{font-size:3.4cqw}.offer .for{font-size:4.2cqw}.offer .seats small{font-size:3.3cqw}.offer .btn{font-size:4cqw;padding:2cqw 3.6cqw}.offer .bar{height:1.8cqw}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:6px 13px;font:600 13.5px var(--ar);color:var(--ink);background:#fff}
+.chips span.hot{border-color:#f3d39a;background:#fff7e8;color:#b36f00}
+.gets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gets div{background:var(--soft);border-radius:16px;padding:18px}
+.gets i{font-style:normal;font-size:22px;display:block;margin-bottom:6px}
+.gets b{display:block;color:var(--ink);font-size:17px;margin-bottom:3px}
+.gets span{font-size:14.5px;color:#555}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.plan section{border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.plan h3{font:700 12px var(--lat);letter-spacing:.14em;color:var(--muted);margin:0 0 8px;direction:ltr;text-align:right}
+.plan ol{list-style:none;margin:0;padding:0;font-size:14.5px}
+.plan li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.plan li:first-child{border-top:0}
+.plan li em{font-style:normal;font:600 11.5px var(--ar);color:var(--muted);white-space:nowrap}
+.plan li.on{color:var(--ink);font-weight:700}.plan li.on em{color:#1f9d55}
+.note{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.pay{margin-top:18px;border:1px solid var(--ink);border-radius:22px;padding:26px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.pay .k{font:700 12px var(--lat);letter-spacing:.16em;color:var(--muted)}
+.pay .p{display:flex;justify-content:center;align-items:baseline;gap:12px;direction:ltr;margin:6px 0 2px}
+.pay .p s{font:700 26px var(--lat);color:#b5b5b5;text-decoration-color:#ff5a4e}
+.pay .p b.free{font:900 52px/1.1 var(--ar);color:var(--accent)}
+.pay .p b{font:900 64px/1 var(--lat);color:var(--ink)}
+.pay .sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+.pay ul{list-style:none;padding:0;margin:0 auto 18px;max-width:440px;text-align:right;font-size:15px}
+.pay li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.pay li::before{content:"✓";color:var(--accent);font-weight:800;margin-left:8px}
+.pay .btn{align-self:center;display:flex;justify-content:center;width:100%;max-width:440px;margin:0 auto;font-size:18px;padding:16px}
+.methods{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.methods span{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:600 13px var(--lat);color:var(--ink);background:#fafafa;direction:ltr}
+.pay small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:14px 0;font:700 16.5px var(--ar);color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 22px/1 var(--lat);color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 14px;color:#444}
+.final{text-align:center;margin-top:56px}
+.final h2{font:900 clamp(30px,6vw,46px)/1.15 var(--ar);color:var(--ink);margin:0 0 8px}
+.final h2 em{font-style:normal;color:var(--accent)}
+.final .btn{align-self:center;margin-top:10px}
+.disc{font-size:12.5px;color:var(--muted);text-align:center;margin-top:18px}
+@media (max-width:620px){.gets,.plan{grid-template-columns:minmax(0,1fr)}}
+h1{font:900 clamp(38px,7vw,62px)/1.12 var(--ar);color:var(--ink);margin:0 0 14px;letter-spacing:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:16.5px;color:var(--body);margin:0 0 6px;max-width:62ch}
+.small{font-size:14px;color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--soft);aspect-ratio:9/16;max-width:100%;position:relative}
+.tile img,.tile video{width:100%;height:100%;object-fit:cover;display:block}
+.tile .cap{position:absolute;inset:auto 0 0 0;padding:28px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font:700 14px/1.3 var(--ar)}
+.tile .cap small{display:block;font:500 12px var(--lat);opacity:.8;direction:ltr;text-align:right}
+.tile.soon{background:#f4f2ee url(media/soon.jpg) center/cover no-repeat}
+.tile.soon .lk{position:absolute;inset:auto 0 9% 0;text-align:center}
+.tile.soon .lk span{display:inline-block;background:#1e1c1a;color:#f4f2ee;font:700 13px var(--ar);padding:7px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.tile:focus-visible,.copy:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.join{margin-top:40px;background:var(--dark);color:#fff;border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;gap:12px}
+.join h2{font:800 30px/1.2 var(--ar);margin:0;color:#fff}
+.join p{margin:0;color:#bdbdbd;font-size:15.5px}
+.btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font:800 17px var(--ar);padding:13px 22px;border-radius:12px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid #444;color:#fff}
+.join small{color:#8a8a8a;font-size:13px}
+/* guide */
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:#fff;border-radius:999px;padding:7px 14px;font:600 13px var(--ar);margin-bottom:16px}
+.pill i{width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.hero-v{margin:26px auto 0;max-width:380px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.08);aspect-ratio:9/16}
+.hero-v video{width:100%;height:100%;object-fit:cover;display:block}
+.eye{font:700 12.5px var(--lat);letter-spacing:.16em;color:var(--accent);direction:ltr;text-align:right;margin:52px 0 6px}
+h2.sec{font:900 clamp(28px,5vw,40px)/1.15 var(--ar);color:var(--ink);margin:0 0 18px;letter-spacing:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li b{display:block;color:var(--ink);font-weight:700}
+.steps li span.n{font:500 14px var(--mono);color:var(--accent);padding-top:2px}
+.steps li small{color:#666;font-size:14.5px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.four div{background:var(--soft);border-radius:14px;padding:14px 16px}
+.four b{display:block;color:var(--ink)}
+.four span{font-size:14.5px;color:#555}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media (max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nums div{border:1px solid var(--line);border-radius:14px;padding:14px}
+.nums b{display:block;font:900 30px var(--lat);color:var(--ink);font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
+.nums span{font-size:13.5px;color:#666}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl .t{font:500 13px var(--mono);color:var(--accent);direction:ltr;text-align:right;padding-top:3px;white-space:nowrap}
+.tl b{display:block;color:var(--ink);font-weight:700;margin-bottom:2px}
+.tl p{margin:0;font-size:15px;color:#555}
+.file{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--dark);color:#fff;border-radius:16px;padding:16px 18px}
+.file b{display:block;direction:ltr;text-align:right;font:700 15px var(--lat)}
+.file small{color:#9a9a9a;font-size:13px}
+.file .soonb{background:#333;color:#bbb;font:700 14px var(--ar);padding:9px 16px;border-radius:10px}
+.prompt{background:var(--dark2);border-radius:18px;overflow:hidden}
+.prompt .hd{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #2a2a2a}
+.prompt .hd b{font:700 12.5px var(--lat);letter-spacing:.12em;color:#9a9a9a;direction:ltr}
+.copy{background:var(--accent);color:#fff;border:0;border-radius:999px;font:700 13px var(--ar);padding:7px 16px;cursor:pointer}
+.prompt pre{margin:0;padding:16px 18px 22px;white-space:pre-wrap;word-break:break-word;font:400 14px/1.85 var(--ar);color:var(--darkfg);direction:rtl;min-width:0}
+.prompt pre strong{color:#fff}
+.foot{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot span:last-child{direction:ltr}
+.ai{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+@media (prefers-reduced-motion:reduce){video{display:none}}
+</style>
+</head>
+<body>
+
+
+<div class="bar"><div class="in"><a class="logo" href="#"><i>UFO</i>UFO <em>Style Club</em></a><span class="by">by Mohamed Naaomy</span></div></div>
+
+<div class="wrap" id="home">
+  <div class="hero">
+    <img class="banner" src="media/naaomy-banner.jpg" alt="محمد نعومي وحواليه ستايلات مونتاج">
+    <div class="offer">
+      <span class="tagf">لفترة محدودة</span>
+      <div class="pr"><s>$30</s><b class="free">مجاناً</b></div>
+      <div class="for">ادخل النادي ببلاش دلوقتي</div>
+      <a class="btn" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">ادخل مجاناً ←</a>
+    </div>
+  </div>
+  <h1>نادي المونتاج<br><em>بكلود</em></h1>
+  <p class="lead">ستايلات مونتاج جاهزة لعيادات الأسنان والتجميل. كل ستايل معاه فيديو، وشرح ثانية بثانية، وبرومبتين تنسخهم في Claude Code، والمونتاج النهائي عشان تنسخه.</p>
+  <div class="chips"><span class="hot">٣٠ ستايل</span><span>برومبتين لكل ستايل</span><span>شرح ثانية بثانية</span><span>ستايل جديد كل يوم</span></div>
+  <div class="join" style="margin:22px 0 30px">
+    <p>النادي مجاني دلوقتي لفترة محدودة بدل ٣٠$ في السنة. لما يبقى مدفوع هنعلن قبلها.</p>
+    <p>جوه النادي: كل الستايلات والبرومبتات والملفات، وستايل جديد كل يوم لحد ما نكمّل ٣٠، وبعدها ستايلات جديدة كل أسبوع.</p>
+    <a class="btn" id="join-top" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">ادخل مجاناً ←</a>
+    <small>الدخول عن طريق Whop بإيميلك، من غير كارت.</small>
+  </div>
+  <p class="small">ستايل مجاني كل يوم، عشان تجرّب قبل ما تشترك.</p>
+  <div class="grid" id="grid"></div>
+
+  <div class="eye">WHAT YOU GET</div>
+  <h2 class="sec">هتاخد إيه جوه النادي</h2>
+  <div class="gets">
+    <div><i>🎬</i><b>كل ستايل كامل</b><span>فيديو الديمو، وشرح كل حركة ثانية بثانية، والأرقام اللي محتاجها: المقاسات والتوقيتات والخطوط.</span></div>
+    <div><i>✳</i><b>برومبتين لكل ستايل</b><span>برومبت أ بيطبّق الستايل على الفوتدج بتاعك، وبرومبت ب بيطلّع نسخة طبق الأصل من الديمو.</span></div>
+    <div><i>📁</i><b>الملفات</b><span>الريفرنس والخام بتوع كل ستايل، عشان تجرّب على نفس الحاجة اللي اشتغلنا عليها.</span></div>
+    <div><i>🦷</i><b>معمول للعيادات</b><span>كل ستايل معاه فكرة ريل لعيادات الأسنان والتجميل: قبل وبعد، شرح إجراء، عروض.</span></div>
+    <div><i>📅</i><b>ستايل جديد كل يوم</b><span>لحد ما نكمّل ٣٠ ستايل، وبعدها ستايلات جديدة كل أسبوع، وكله داخل في اشتراكك.</span></div>
+    <div><i>💬</i><b>شات الأعضاء</b><span>شات على Whop للأعضاء بس. لو وقفت في حاجة، اسأل وإحنا نرد.</span></div>
+  </div>
+
+  <div class="eye">THE PLAN</div>
+  <h2 class="sec">الـ٣٠ ستايل</h2>
+  <div class="plan"><section><h3>STYLES 01–10</h3><ol><li class="on"><span>01 · لوح الجلاس</span><em>متاح</em></li><li class=""><span>02 · الكارت الأبيض</span><em>قريباً</em></li><li class=""><span>03 · كلام على الحيطة</span><em>قريباً</em></li><li class=""><span>04 · كلمات عملاقة ورايا</span><em>قريباً</em></li><li class=""><span>05 · حيطة الريلز</span><em>قريباً</em></li><li class=""><span>06 · ٤ لوكات مرة واحدة</span><em>قريباً</em></li><li class=""><span>07 · أيقونات بتلف</span><em>قريباً</em></li><li class=""><span>08 · كليبات بتلف</span><em>قريباً</em></li><li class=""><span>09 · شلال صور</span><em>قريباً</em></li><li class=""><span>10 · قصة من صور ثابتة</span><em>قريباً</em></li></ol></section><section><h3>STYLES 11–20</h3><ol><li class=""><span>11 · كارت رخام</span><em>قريباً</em></li><li class=""><span>12 · كروت ورق كهرماني</span><em>قريباً</em></li><li class=""><span>13 · كارت واحد ٤ مشاهد</span><em>قريباً</em></li><li class=""><span>14 · كرة كروم</span><em>قريباً</em></li><li class=""><span>15 · كرة نبيتي</span><em>قريباً</em></li><li class=""><span>16 · نفق الموبايلات</span><em>قريباً</em></li><li class=""><span>17 · تاجز على الكلام</span><em>قريباً</em></li><li class=""><span>18 · قصاصات</span><em>قريباً</em></li><li class=""><span>19 · طالع من الكادر</span><em>قريباً</em></li><li class=""><span>20 · الأحمر بس</span><em>قريباً</em></li></ol></section><section><h3>STYLES 21–30</h3><ol><li class=""><span>21 · من رمادي لدهبي</span><em>قريباً</em></li><li class=""><span>22 · أبيض وأسود لنبيتي</span><em>قريباً</em></li><li class=""><span>23 · عناوين هادية</span><em>قريباً</em></li><li class=""><span>24 · ضرب أقوى</span><em>قريباً</em></li><li class=""><span>25 · عداد وأعمدة</span><em>قريباً</em></li><li class=""><span>26 · توك هيد</span><em>قريباً</em></li><li class=""><span>27 · بودكاست</span><em>قريباً</em></li><li class=""><span>28 · إعلان عيادة</span><em>قريباً</em></li><li class=""><span>29 · خليه بريميوم</span><em>قريباً</em></li><li class=""><span>30 · كلود بيقرا الفوتدج</span><em>قريباً</em></li></ol></section></div>
+  <p class="note">بينزل ستايل جديد كل يوم. الترتيب والأسامي ممكن يتغيّروا شوية وإحنا شغالين.</p>
+
+  <div class="pay" id="checkout">
+    <div class="k">UFO STYLE CLUB · لفترة محدودة</div>
+    <div class="p"><s>$30</s><b class="free">مجاناً</b></div>
+    <p class="sub">بدل ٣٠$ في السنة · لفترة محدودة · من غير كارت</p>
+    <ul>
+      <li>كل الستايلات اللي نزلت، وكل ستايل جديد بينزل</li>
+      <li>برومبتين لكل ستايل، والشرح ثانية بثانية</li>
+      <li>الملفات: الريفرنس والخام</li>
+      <li>شات الأعضاء على Whop</li>
+    </ul>
+    <a class="btn" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">ادخل النادي مجاناً ←</a>
+    <small>بتسجّل بإيميلك على Whop، وبتدخل النادي علطول.</small>
+  </div>
+
+  <div class="eye">QUESTIONS</div>
+  <h2 class="sec">أسئلة</h2>
+  <div class="faq"><details><summary>لازم أكون مونتير؟</summary><p>لأ. بتدّي Claude الكليب، وتلزق البرومبت، وتكتبله ملاحظاتك عادي، زي «كبّر الكلام» أو «بطّأ الزووم». لو بتعرف تكتب رسالة، هتعرف تعمل ده.</p></details><details><summary>محتاج إيه عشان أبدأ؟</summary><p>اشتراك Claude فيه Claude Code، وجهاز Mac أو Windows عادي. Claude بيشغّل الأدوات المجانية اللي محتاجها (ffmpeg وPython وChrome) لوحده.</p></details><details><summary>ينفع أعمل الستايل على فيديوهات العميل؟</summary><p>أيوه. برومبت أ معمول مخصوص لده: بيطبّق الستايل على أي كليب، بتاعك أو بتاع عميلك. وبرومبت ب بيطلّعلك نسخة طبق الأصل من الديمو.</p></details><details><summary>الشغل هيطلع شكله AI ومكرر؟</summary><p>ده بيحصل لما Claude يخمّن. البرومبتات عندنا بتخليه يقيس الريفرنس فريم بفريم ويمشي على توقيتاته بالظبط، مش يألّف من دماغه.</p></details><details><summary>هيخلّص الليميت بتاع Claude؟</summary><p>على حسب طول الفيديو والستايل. البرومبتات مكتوبة عشان يوصل للنتيجة من أول مرة، من غير لف كتير.</p></details><details><summary>هو مجاني بجد؟</summary><p>أيوه، النادي مجاني دلوقتي لفترة محدودة. بعدها هيبقى مدفوع (٣٠$ في السنة)، وهنعلن قبلها، ومحدش هيتسحب منه فلوس من غير ما يشترك بنفسه.</p></details><details><summary>أدخل إزاي؟</summary><p>دوس «ادخل مجاناً»، وسجّل بإيميلك على Whop، وهتلاقي النادي والستايلات وشات الأعضاء جوه. مش محتاج كارت.</p></details><details><summary>أنا دكتور ومش فاضي أعمل ده بنفسي؟</summary><p>يوفو بتعمله ليك. ابعتلنا «يوفو» على إنستجرام <a href="https://www.instagram.com/ufo.ae/" target="_blank" rel="noopener">@ufo.ae</a>.</p></details></div>
+
+  <div class="final">
+    <h2>بطّل تمنتج<br><em>بإيدك.</em></h2>
+    <p class="small" style="margin:0">خلّي Claude يعمل الشغل، وإنت خد النتيجة.</p>
+    <a class="btn" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">ادخل مجاناً ←</a>
+  </div>
+  <p class="disc">Claude من منتجات Anthropic. UFO Style Club مش تابع لـAnthropic.</p>
+  <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
+</div>
+
+<div class="wrap" id="guide" hidden>
+  <span class="pill"><i></i>ستايل مجاني النهارده · لوح الجلاس · Claude</span>
+  <h1>لسه سهران<br><em>بتمنتج بإيدك؟</em></h1>
+  <p class="lead">Claude أخد كليب خام واحد وعمل منه المونتاج ده: تلوين بنفسجي، كلمات كبيرة جوه لوح جلاس ورا الشخص، فاصل جرافيك غامق نقطه بتتجمع في انفجار، وكل المؤثرات الصوتية. البرومبتين تحت، ببلاش.</p>
+  <div class="hero-v"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video></div>
+  <p class="ai">الفيديو بالذكاء الاصطناعي</p>
+
+  <div class="join">
+    <h2>دكتور ومش فاضي تعمل ده بنفسك؟</h2>
+    <p>يوفو بتصوّر وتمنتج ريلز العيادات في دبي. ابعتلنا «يوفو» على إنستجرام.</p>
+    <a class="btn" href="https://www.instagram.com/ufo.ae/" target="_blank" rel="noopener">@ufo.ae ←</a>
+  </div>
+
+  <div class="eye">BEFORE YOU START</div>
+  <h2 class="sec">محتاج إيه</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><div><b>Claude Code</b><small>من تطبيق Claude Desktop أو إضافة VS Code. ده اللي بيخلي Claude يشغّل ffmpeg وPython وChrome على جهازك، مش يتكلم عنهم وبس.</small></div></li>
+    <li><span class="n">2</span><div><b>الكليب بتاعك للبرومبت أ</b><small>فيديو ليك وإنت واقف بتتكلم، والكاميرا ثابتة، وفوق راسك مساحة. احفظه باسم assets/clip.mp4 ومعاه اللوجو بتاعك.</small></div></li>
+    <li><span class="n">3</span><div><b>reference.mp4 للبرومبت ب</b><small>المونتاج النهائي اللي هتنسخه. حطّه في نفس الفولدر جنب الكليب بتاعك.</small></div></li>
+    <li><span class="n">4</span><div><b>الزق البرومبت أ (الستايل) أو ب (نسخة ١:١)</b><small>في أ، Claude بيوريك خطة وصورة لكل جزء الأول. في ب، بيقيس الريفرنس جزء جزء في REF.md الأول.</small></div></li>
+    <li><span class="n">5</span><div><b>ملاحظة واحدة في المرة</b><small>ملاحظات محددة، زي «الكلمة غطّت عيني» أو «الخطوط وصلت للنقط متأخر» أو «حافة القص بترعش عند الشعر».</small></div></li>
+  </ol>
+
+  <div class="eye">THE EDIT, SECOND BY SECOND</div>
+  <h2 class="sec">المونتاج ثانية بثانية</h2>
+  <div class="four">
+    <div><b>١. الكلمة</b><span>كلمة كبيرة جوه لوح جلاس، ورا راس الشخص.</span></div>
+    <div><b>٢. الكوبري</b><span>الكاميرا بتقرّب، ومربع لافندر بيدخل.</span></div>
+    <div><b>٣. الانفجار</b><span>خطوط بتوصّل المربع بكل نقطة.</span></div>
+    <div><b>٤. النهاية</b><span>كلمة كبيرة بين قوسين، وسطر صغير فوقها.</span></div>
+  </div>
+  <div class="nums">
+    <div><b>0</b><span>كيفريم بإيدك</span></div>
+    <div><b>6.7s</b><span>من الأول للآخر</span></div>
+    <div><b>1</b><span>كليب خام، جنب المونتاج</span></div>
+    <div><b>2</b><span>برومبت: الستايل أو نسخة ١:١</span></div>
+  </div>
+  <ol class="tl">
+    <li><span class="t">0–1 s</span><div><b>الترتيب و«لسه»</b><p>الخام بيلعب أبيض وأسود في كارت صغير على الشمال، والمونتاج بالتلوين البنفسجي في كارت كبير على اليمين، والاتنين مع بعض. في المونتاج، لوح جلاس غامق بشَرطة فوق ونقط صغيرة واقف ورا الشخص. «لسه» بتدخل نسخ شبح ورا بعض وتتجمع حادة، والراس مغطية حافتها اللي تحت.</p></div></li>
+    <li><span class="t">1–2.3 s</span><div><b>تقريب على «بإيدك!»</b><p>«سهران» و«بتمنتج» و«بإيدك!» بتتبدل على كلامه. الفوتدج واللوح والكلمة بيكبروا مع بعض زي كاميرا بتقرّب ببطء. مربع لافندر مدوّر بيظهر عند الطرف الشمال.</p></div></li>
+    <li><span class="t">2.3–3.5 s</span><div><b>الكارت الغامق</b><p>قطع على كارت بنفسجي غامق بلمعة ناعمة. «برومبت واحد يظبطها؟» بيتكتب كلمة كلمة صغير في النص، وتحته نقطتين.</p></div></li>
+    <li><span class="t">3.5–4.7 s</span><div><b>النقط بتتجمع</b><p>«وفّر» فوق، ونقط بيضا متفرقة حوالين المربع اللي في النص. بعدها «تعبك» و«شغّل» و«مخك»، وخطوط رفيعة بتوصّل المربع بكل نقطة زي انفجار.</p></div></li>
+    <li><span class="t">4.7–4.8 s</span><div><b>التايل</b><p>الأيقونة بتنزل في تايل كبير، وجنبها نسخة شبح.</p></div></li>
+    <li><span class="t">4.8–5.5 s</span><div><b>الكارت الفاتح</b><p>الكارت كله بيبقى لافندر فاتح: «استخدم Claude» بخط صغير فوق انفجار كورال كبير.</p></div></li>
+    <li><span class="t">5.5–6.7 s</span><div><b>الرجوع على الشخص</b><p>رجوع على الفوتدج من غير اللوح. «برومبت» كبيرة ورا الراس بين قوسين، و«مونتاجك بـ» حروفها بتتلخبط فوقها وبتستقر.</p></div></li>
+  </ol>
+
+  <div class="eye">THE FILES</div>
+  <h2 class="sec">المونتاج النهائي</h2>
+  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 6.7 ثانية</small></div><span class="soonb">قريباً</span></div>
+
+  <div class="eye" id="prompt-a">PROMPT A · THIS EXACT STYLE</div>
+  <h2 class="sec">اعمل مونتاج لوح الجلاس زي ده</h2>
+  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" id="copy-a" data-for="pa">انسخ</button></div>
+<pre id="pa"><strong>إنت المونتير والموشن ديزاينر بتاعي.</strong> حوّل الكليب الخام بتاعي (assets/clip.mp4: أنا واقف بجسمي كله وبتكلم) لريل رأسي 1080×1920، 30 فريم في الثانية، كله بالكود: Python وffmpeg للفوتدج، قص الشخص (mask) في كل فريم، والجرافيك صفحة HTML/CSS بتترندر فريم فريم في Chrome headless (Playwright)، وffmpeg يجمّع ويصدّر. من غير After Effects ومن غير ما أحط أي كيفريم بإيدي.
+
+<strong>الأول:</strong> فرّغ كلامي بتوقيت كل كلمة (Whisper). اختار من كل جملة الكلمة اللي شايلة المعنى، واكتب خطة: أنهي جمل تفضل عليّا بكلمة ورا راسي، وأنهي ٢ لـ ٣ ثواني يبقوا فاصل جرافيك. ارندر صورة واحدة لكل جزء، وورّيني الخطة والصور قبل أي أنيميشن. العنوان والكلمة اللي هيكتبوها في الكومنت: [اكتبهم هنا]. اللوجو بتاعي في assets/.
+
+<strong>الستايل</strong> (بنفسجي غامق، لافندر، أبيض، ولون مميز واحد)
+١. التلوين: الظلال والخلفية بنفسجي غامق، الإضاءة الدافية تفضل دافية، البشرة طبيعية، كونتراست ناعم.
+٢. اقطعني في كل فريم بحافة ناعمة ١–٢ بكسل، واتأكد إنها مش بترعش. ترتيب الطبقات من ورا لقدام: الفوتدج، لوح الجلاس، الكلمة، أنا.
+٣. اللوح: جلاس غامق شفاف بزوايا مدورة، حافة نور رفيعة، شَرطة صغيرة فوق في النص، ونقط صغيرة جواه، واقف ورايا من فوق راسي لحد وسطي.
+٤. الكلمة: جوه اللوح بخط عربي عريض (Rubik 800)، والمسافة بين الحروف صفر عشان الحروف تفضل موصولة. راسي تغطي حافتها اللي تحت بس. بتدخل ٣ نسخ شبح من الجنب وتتجمع في كلمة واحدة حادة في حوالي ٠٫٣ ثانية، على نفس الفريم اللي بقولها فيه.
+٥. الكاميرا: تبدأ قريبة (×1.9) وترجع للكادر الكامل في أول ٥ فريمات، وبعدها تقريب بطيء حوالي ٢٣٪ على كلمات البداية.
+٦. الكوبري: مربع لافندر مدوّر بيدخل من الشمال على آخر كلمة، يكبر، ونقطع عليه.
+٧. الفاصل على كارت بنفسجي غامق بلمعة في النص: سطر صغير بيتكتب كلمة كلمة وتحته نقطتين. بعدها المربع في النص، ونقط بيضا بتنط حواليه (0 ← 1.15 ← 1)، وكلمة فوقه، وخطوط رفيعة بتترسم من المربع لكل نقطة.
+٨. الأيقونة: بتنزل في تايل كبير ووراها نسخة شبح لفريمين، وبعدها الكارت كله يبقى لافندر فاتح وعليه جملة قصيرة فوق الأيقونة.
+٩. النهاية عليّا من غير اللوح: آخر كلمة كبيرة ورا راسي بين قوسين (فوق يمين وتحت شمال)، وفوقها سطر صغير حروفه بتتلخبط وتستقر.
+
+<strong>الـ Showcase</strong> (رندر تاني للإنستجرام)
+- خلفية أوف وايت، ووراها انفجار ضخم باهت جداً بلون البراند.
+- فوق: عنوان سطر واحد فيه كلمة ملوّنة، وتحته بيل صغير غامق عليه اللوجو واسم.
+- كارت صغير على الشمال عليه بيل «الخام» بنقطة بنفسجي، والخام شغال أبيض وأسود. وفوقه على اليمين كارت أكبر عليه المونتاج، والاتنين مع بعض، بزوايا مدورة وظل ناعم.
+- تحت الكروت: «اكتب [الكلمة]» بلون البراند، وتحتها سطر الوعد.
+
+<strong>قواعد الحركة</strong>
+- كل كلمة تنزل على الفريم اللي بتتقال فيه. كلمة واحدة على الشاشة في المرة.
+- مفيش حاجة تظهر فجأة: الكلمات بنسخ شبح أو بحروف بتتلخبط، النقط بتنط، والخطوط بتترسم من النص لبره.
+- الكلمة ممكن تستخبى ورا راسي، بس عمرها ما تغطي وشي.
+- اللون المميز على الأيقونة بس.
+
+<strong>الصوت:</strong> صوتي الأول، وبعده ووش خفيف مع كل كلمة، وتيك مع كل نقطة، وصوت بيعلى قبل الانفجار، وضربة لما الأيقونة تنزل، وكله تحت صوتي. الصوت النهائي -14 LUFS.
+
+<strong>المراجعة:</strong> صدّر صورة لكل جزء واتأكد: مفيش كلمة على وشي، حافة القص نضيفة، مفيش حاجة لامسة طرف الكارت، والخام والمونتاج مع بعض. بعدها ارندر edit.mp4 (المونتاج) وshowcase.mp4 (الترتيب اللي فوق).</pre></div>
+
+  <div class="eye" id="prompt-b">PROMPT B · COPY IT 1:1</div>
+  <h2 class="sec">انسخ reference.mp4 على الفيديو بتاعك</h2>
+  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" id="copy-b" data-for="pb">انسخ</button></div>
+<pre id="pb"><strong>انسخ مونتاج reference.mp4 على الكليب بتاعي ١:١.</strong> نفس الترتيب والتوقيت والتلوين والخطوط والألوان والحركة والصوت، بالفوتدج بتاعي وكلماتي واللوجو بتاعي. كله بالكود: Python وffmpeg للفوتدج والقص، وصفحة HTML/CSS بتترندر فريم فريم في Chrome headless للجرافيك. من غير After Effects ومن غير كيفريمز بإيدك.
+
+١. قسّم reference.mp4 لأجزاء: كل تغيير كلمة، كل قطع، كل عنصر جرافيك جديد. اكتب REF.md لكل جزء بأرقام <strong>مقاسة من الفريمات نفسها، مش متخمنة</strong>: أماكن ومقاسات الكروت والزوايا، مقاس اللوح وحافته والشَرطة والنقط، حجم ووزن كل كلمة، الألوان مأخوذة من الفريم، وكل عنصر بيبدأ ويخلص امتى وبأنهي منحنى حركة. لو الريفرنس أصغر من 1080×1920، كبّر كل الأرقام بنفس النسبة.
+٢. قيس الكاميرا: الزووم والمكان في كل فريم، عشان الكاميرا عندي تتحرك نفس المقدار على نفس الفريمات.
+٣. قيس الطبقات: كل كلمة واقفة فين بالنسبة للراس، والراس بتغطي قد إيه منها، وطابق ده بالقص بتاعي.
+٤. ارسم الفاصل كفيكتور: مكان كل نقطة، ترتيب رسم الخطوط، مسار المربع، مقاس التايل، مكان النسخة الشبح، ولون الكارت الفاتح.
+٥. اكتب نسختي: كلمة لكل جزء بنفس الإيقاع، والعنوان والكلمة اللي في الكومنت. اللوجو بتاعي مكان الأيقونة، بنفس المقاس.
+٦. ابني جزء جزء: ارندره جنب الريفرنس، واكتب DIFF.md بكل فرق (الأكبر الأول)، صلّح، وقارن تاني. متتنقلش للجزء اللي بعده غير لما يتطابق.
+٧. ارسم كل الجرافيك من الأول بدقة كاملة. ماتقصش حاجة من الريفرنس وتكبّرها.
+٨. المؤثرات الصوتية على نفس فريمات الريفرنس.
+٩. في الآخر اعمل مقارنة جنب بعض (الريفرنس شمال ونسختي يمين)، واتأكد فريم فريم إن مفيش رعشة وإن حافة القص ثابتة. ماتسألنيش، ورّيني النتيجة.</pre></div>
+
+  <div class="join">
+    <h2>عايز كل الستايلات؟</h2>
+    <p>النادي مجاني دلوقتي لفترة محدودة بدل ٣٠$ في السنة. كل يوم ستايل جديد لحد ٣٠، وبعدها كل أسبوع.</p>
+    <a class="btn" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">ادخل مجاناً ←</a>
+    <a class="btn ghost" href="#">← كل الستايلات</a>
+  </div>
+  <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
+</div>
+
+<script>
+document.querySelectorAll('.seats').forEach(e=>{const t=+e.dataset.taken,n=+e.dataset.total,ar=x=>x.toLocaleString('ar-EG');
+ e.querySelector('.bar span').style.width=Math.max(3,t/n*100)+'%';
+ e.querySelector('small').textContent=`باقي ${ar(n-t)} مكان من ${ar(n)}`;});
+const SOON=['كلام على الحيطة','حيطة الريلز','٤ لوكات مرة واحدة','أيقونات بتلف','شلال صور','الأحمر بس','من رمادي لدهبي','عداد وأعمدة'];
+document.getElementById('grid').innerHTML=
+ `<a class="tile" href="#style-01" id="t-01"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">مجاني</span><div class="cap">لسه سهران بتمنتج بإيدك؟<small>STYLE 01 · GLASS PANEL</small></div></a>`+
+ SOON.map(()=>`<div class="tile soon"><div class="lk"><span>🔒 للأعضاء · قريباً</span></div></div>`).join('');
+function route(){const h=location.hash, g=['#style-01','#prompt-a','#prompt-b'].includes(h);
+  document.getElementById('home').hidden=g; document.getElementById('guide').hidden=!g;
+  if(h==='#prompt-a'||h==='#prompt-b'){document.querySelector(h).scrollIntoView();} else window.scrollTo(0,0);}
+addEventListener('hashchange',route); route();
+document.addEventListener('click',e=>{const b=e.target.closest('.copy'); if(!b) return; const pre=document.getElementById(b.dataset.for);
+  const ok=()=>{b.textContent='اتنسخ ✓'; setTimeout(()=>b.textContent='انسخ',1600)};
+  (navigator.clipboard?navigator.clipboard.writeText(pre.innerText):Promise.reject()).then(ok).catch(()=>{const r=document.createRange(); r.selectNodeContents(pre); const s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent='اتحدد، انسخه'});});
+</script>
+
+</body>
+</html>
