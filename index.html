@@ -102,6 +102,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .tile img,.tile video{width:100%;height:100%;object-fit:cover;display:block}
 .tile .cap{position:absolute;inset:auto 0 0 0;padding:28px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font:700 14px/1.3 var(--ar)}
 .tile .cap small{display:block;font:500 12px var(--lat);opacity:.8;direction:ltr;text-align:right}
+.tile.soon.teaser{background-size:cover;background-position:center}
 .tile.soon{background:#f4f2ee url(media/soon.jpg) center/cover no-repeat}
 .tile.soon .lk{position:absolute;inset:auto 0 9% 0;text-align:center}
 .tile.soon .lk span{display:inline-block;background:#1e1c1a;color:#f4f2ee;font:700 13px var(--ar);padding:7px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.15)}
@@ -534,9 +535,10 @@ STYLES.push({n:3,live:false,tile:`<a class="tile" href="#style-03"><video src="m
 STYLES.push({n:4,live:false,tile:`<a class="tile" href="#style-04"><video src="media/style04.mp4" poster="media/style04.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">إنت مش بتنافس على السعر<small>STYLE 04 · SPOTLIGHT</small></div></a>`}); // set live:true on posting day
 const SOON=[];
 const TOTAL_TILES=9;
-(function(){const live=STYLES.filter(x=>x.live).sort((a,b)=>b.n-a.n);
+(function(){const live=STYLES.filter(x=>x.live).sort((a,b)=>b.n-a.n), wait=STYLES.filter(x=>!x.live).sort((a,b)=>a.n-b.n);
+ const teaser=x=>`<div class="tile soon teaser" style="background-image:url(media/style${String(x.n).padStart(2,'0')}-teaser.jpg)"><div class="lk"><span>🔒 للأعضاء · قريباً</span></div></div>`;
  const soon=`<div class="tile soon"><div class="lk"><span>🔒 للأعضاء · قريباً</span></div></div>`;
- document.getElementById('grid').innerHTML=live.map(x=>x.tile).join('')+`<a class="tile" href="#style-01" id="t-01"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">مجاني</span><div class="cap">لسه سهران بتمنتج بإيدك؟<small>STYLE 01 · GLASS PANEL</small></div></a>`+soon.repeat(Math.max(0,TOTAL_TILES-1-live.length));
+ document.getElementById('grid').innerHTML=live.map(x=>x.tile).join('')+`<a class="tile" href="#style-01" id="t-01"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">مجاني</span><div class="cap">لسه سهران بتمنتج بإيدك؟<small>STYLE 01 · GLASS PANEL</small></div></a>`+wait.map(teaser).join('')+soon.repeat(Math.max(0,TOTAL_TILES-1-live.length-wait.length));
  live.forEach(x=>{const l=document.getElementById('plan-'+String(x.n).padStart(2,'0')); if(l){l.className='on'; l.querySelector('em').textContent='متاح';}});})();
 function route(){const h=location.hash; let n=0;
   if(['#style-01','#prompt-a','#prompt-b'].includes(h)) n=1;
