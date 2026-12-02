@@ -536,8 +536,8 @@ STYLES.push({n:4,live:false,tile:`<a class="tile" href="#style-04"><video src="m
 const SOON=[];
 const TOTAL_TILES=9;
 (function(){const live=STYLES.filter(x=>x.live).sort((a,b)=>b.n-a.n), wait=STYLES.filter(x=>!x.live).sort((a,b)=>a.n-b.n);
- const teaser=x=>`<div class="tile soon teaser" style="background-image:url(media/style${String(x.n).padStart(2,'0')}-teaser.jpg)"><div class="lk"><span>🔒 للأعضاء · قريباً</span></div></div>`;
- const soon=`<div class="tile soon"><div class="lk"><span>🔒 للأعضاء · قريباً</span></div></div>`;
+ const teaser=x=>`<div class="tile soon teaser" style="background-image:url(media/style${String(x.n).padStart(2,'0')}-teaser.jpg)"><div class="lk"><span>🔒 للأعضاء فقط</span></div></div>`;
+ const soon=`<div class="tile soon"><div class="lk"><span>🔒 للأعضاء فقط</span></div></div>`;
  document.getElementById('grid').innerHTML=live.map(x=>x.tile).join('')+`<a class="tile" href="#style-01" id="t-01"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">مجاني</span><div class="cap">لسه سهران بتمنتج بإيدك؟<small>STYLE 01 · GLASS PANEL</small></div></a>`+wait.map(teaser).join('')+soon.repeat(Math.max(0,TOTAL_TILES-1-live.length-wait.length));
  live.forEach(x=>{const l=document.getElementById('plan-'+String(x.n).padStart(2,'0')); if(l){l.className='on'; l.querySelector('em').textContent='متاح';}});})();
 function route(){const h=location.hash; let n=0;
