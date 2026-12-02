@@ -104,7 +104,10 @@ h1 em{font-style:normal;color:var(--accent)}
 .tile .cap{position:absolute;inset:auto 0 0 0;padding:28px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font:700 14px/1.3 var(--ar)}
 .tile .cap small{display:block;font:500 12px var(--lat);opacity:.8;direction:ltr;text-align:right}
 .tile .tag.lockt{position:absolute;top:10px;right:10px;background:#111;color:#fff;font:700 12px Rubik;padding:4px 10px;border-radius:999px}
-.tile.timed{cursor:default;position:relative}
+.tile.timed{cursor:pointer;position:relative}
+.locked.tlock .cd.big{display:inline-block;background:#e0900a;color:#fff;font:800 26px var(--lat);letter-spacing:1px;padding:8px 18px;border-radius:14px;direction:ltr;font-variant-numeric:tabular-nums;margin:6px 0 10px}
+.locked.tlock .btn{margin:4px}
+.locked.tlock .btn.ghost{color:#1e1c1a;border-color:#1e1c1a;background:transparent}
 .tile.timed .lk2{position:absolute;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;align-items:center;gap:4px;z-index:3;direction:rtl}
 .tile.timed .lk2 span{display:none}
 .tile.timed .cd{display:inline-block;white-space:nowrap;background:#e0900a;color:#fff;font:800 11px var(--lat);padding:4px 7px;border-radius:999px;direction:ltr;font-variant-numeric:tabular-nums;box-shadow:0 4px 10px rgba(0,0,0,.25)}
@@ -360,49 +363,8 @@ h2.sec{font:900 clamp(28px,5vw,40px)/1.15 var(--ar);color:var(--ink);margin:0 0 
   <div class="eye">THE EDIT, SECOND BY SECOND</div><h2 class="sec">المونتاج ثانية بثانية</h2>
   <div class="nums"><div><b>0</b><span>كيفريم بإيدك</span></div><div><b>7.4s</b><span>المونتاج (والريل 11.9s بالكارت الأخير)</span></div><div><b>1</b><span>لقطة خام ثابتة، ٦ ثواني</span></div><div><b>2</b><span>برومبت: الستايل أو نسخة ١:١</span></div></div><ol class="tl"><li><span class="t">0.0–0.3 s</span><div><p>دخلة: الكادر بيبدأ قريب ومهزوز (موشن بلَر) ويفتح على الواسع. الكبسولة الإزاز بتكبر وتوضح وراه، و+ لايم بيلف وهو داخل من اليمين، و× من الشمال.</p></div></li><li><span class="t">0.1–0.6 s</span><div><p><b>المذنّب:</b> خط نور أبيض رفيع من ورا وتقيل من قدّام، بيعدّي من اليمين للشمال، و«إنت مش» بتظهر وراه بالظبط. ٥ مربعات لايم بتنوّر واحد واحد فوق الراس، وموجة نور بتجري عليهم.</p></div></li><li><span class="t">0.8–1.0 s</span><div><p>المذنّب بيلف ويرجع، و<b>«السعر.»</b> بتدخل من الشمال بموشن بلَر أفقي تقيل وتقف. المربعات بتطفي.</p></div></li><li><span class="t">0.9–1.2 s</span><div><p><b>«بتنافس»</b> بتتكتب بخط مايل لايم، وقدّامها سن قلم منوّر وشرار صغير، و«على» بتظهر بعدها. الـ+ بيلف ٤٥° ويبقى ×.</p></div></li><li><span class="t">1.2–3.0 s</span><div><p>ثبات بزووم بطيء. سهم ورقي صغير بيطير ناحية لمبة الكبسولة.</p></div></li><li><span class="t">3.0–3.3 s</span><div><p><b>التقليب:</b> الكبسولة بتتقفل لمربع صغير، والسهم بيلف جواه ويبقى علامة ✓. «إنت مش» بتعمل جليتش وتبقى «إنت». «السعر.» بتصغر وتقع، و<b>«الثقة.»</b> بتكبر مكانها من بلَر.</p></div></li><li><span class="t">3.2–3.8 s</span><div><p><b>الحلقة:</b> حلقة لايم بتطلع صغيرة حوالين الكلام وتتمدد لمثمّن كبير، وبعدين تخفت. سهم أبيض بيخرج من المربع ويجري على الحلقة.</p></div></li><li><span class="t">4.1–4.6 s</span><div><p>الخروج: «إنت» و«بتنافس على» بيتسحبوا يمين بسرعة وبيولّعوا لايم، و«الثقة.» ثابتة. الكاميرا بتدخل وتغبّش.</p></div></li><li><span class="t">4.6–4.9 s</span><div><p><b>قطع على الأسود:</b> «محتوى عيادتك / <b>بيبيّنها</b> ؟» داخلين مع بعض من الشمال بموشن بلَر. الكلمة الكبيرة متدرجة من الأبيض للايم وبتنوّر، وفيه قوسين بيلفّوا.</p></div></li><li><span class="t">5.8–6.0 s</span><div><p>الكارت الأسود بينزل لتحت ويكبر ويغبّش.</p></div></li><li><span class="t">6.0–7.4 s</span><div><p>رجوع عليه بزووم وبلَر. «خلّي محتواك» صغيرة ← <b>«يبيع.»</b> لايم بتنزل كبيرة ومغبّشة وتقعد. ٣ فقاعات بتطير من اليمين وتستقر فوق.</p></div></li><li><span class="t">7.4–11.9 s</span><div><p>«تفاصيل المونتاج»: جريد ٣×٣ من مشاهد الفيديو نفسه + «اكتب «نادي المونتاج» وخد برومبت الفيديو ده ببلاش». الربع اللي تحت فاضي عشان واجهة إنستجرام.</p></div></li></ol>
   <div class="eye">STYLE RULES</div><h2 class="sec">اللي بيخليه شيك</h2><div class="four"><div><span><b>الطبقات:</b> الفوتدج ← الكبسولة الإزاز والحلقة ← الكلام ← الشخص المقصوص ← العلامات والمذنّب. الراس بتغطي حافة الكلمة الكبيرة من تحت بس، عمرها ما تغطي الوش.</span></div><div><span><b>كل كلمة ليها دخلة مختلفة:</b> سطر بيظهر ورا مذنّب، كلمة بتدخل بموشن بلَر أفقي، خط مايل بيتكتب بسن قلم، كلمة بتكبر من بلَر، مجموعة كاملة بتنزلق، وكلمة بتنزل كبيرة وتقعد. ممنوع «fade» عادي.</span></div><div><span><b>لونين وبس:</b> أبيض متدرج (فاتح فوق، رمادي تحت) + لايم منوّر. النقطة اللي بعد الكلمة الكبيرة بالّلون التاني.</span></div><div><span><b>الكاميرا دايماً حية:</b> حركة إيد خفيفة طول الوقت، وزووم داخل بطيء. كل نقلة بزووم سريع وموشن بلَر، ومعاها الفوكس بيروح ويرجع مرة واحدة.</span></div><div><span><b>القص نضيف:</b> موديل قص دقيق (bria-rmbg) على الفريم بحجمه الكامل، وحافة ناعمة أقل من 1px.</span></div><div><span><b>الصوت:</b> المؤثرات على فريمات الظهور بالظبط، والموسيقى واطية تحتها.</span></div></div>
-  <div class="eye">THE FILES</div><h2 class="sec">المونتاج النهائي</h2>
-  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 7.4 ثانية · من غير صوت</small></div><a class="getb" href="media/style03-reference.mp4" download="reference.mp4">تحميل</a></div>
-  <div class="eye" id="s3-prompt-a">PROMPT A · THIS EXACT STYLE</div><h2 class="sec">الستايل ده على شغلك</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" data-for="pa3">انسخ</button></div>
-<pre id="pa3">إنت المونتير والموشن ديزاينر بتاعي. عايزك تعمل ريل رأسي 1080x1920، 30fps، كله بالكود — من غير After Effects ومن غير keyframes بإيدي.
-
-الأدوات: Python + ffmpeg للفوتدج، قص الشخص فريم بفريم بموديل دقيق (rembg بموديل bria-rmbg على الفريم بحجمه الكامل، حافة ناعمة أقل من 1px)، وصفحة HTML واحدة فيها دالة render(t) بترسم الفريم في الوقت t، وتترندر فريم فريم بـ Playwright/Chrome، وffmpeg يجمّع الصورة والصوت.
-
-الخام: assets/clip.mp4 — شخص قاعد ثابت في مكان غامق، نور من فوق، فاضي فوق راسه.
-الكلام (عربي، RTL، Rubik 500 للسطر الصغير، Rubik 800 للكلمة الكبيرة، وخط نسخ مايل زي Amiri Bold Italic للكلمة اللايم):
-١) سطر صغير [..] + كلمة مايلة [..] + كلمة كبيرة [..]
-٢) نفس السطر بعد ما يتقلب [..] + الكلمة الكبيرة العكس [..]
-٣) كارت أسود: سطر صغير [..] + كلمة كبيرة [..] + علامة استفهام صغيرة
-٤) الختام: سطر صغير [..] + كلمة كبيرة لايم [..]
-
-الستايل:
-1. ألوان: أسود، أبيض متدرج من فوق لتحت (أبيض ← رمادي) بضل تحت، ولايم #e4f23c منوّر. بعد كل كلمة كبيرة نقطة دايرية باللون التاني.
-2. الطبقات من ورا لقدّام: الفوتدج، كبسولة إزاز (مستطيل حوافه مدورة جداً، شفاف ومغبّش من ورا، وفوقه لمبة بيضا منوّرة) وراه، الكلام، الشخص المقصوص، العلامات (+ و× لايم) والمؤثرات. الراس تغطي حافة الكلمة الكبيرة من تحت بس.
-3. الدخلات (كل واحدة مختلفة، مفيش fade عادي):
-   - السطر الأول بيظهر ورا &quot;مذنّب&quot; نور أبيض (خط رفيع من ورا تقيل من قدّام) بيعدّي من اليمين للشمال.
-   - مربعات لايم بتنوّر واحد واحد وعليها موجة نور، وبتطفي لما الكلمة الكبيرة تدخل.
-   - الكلمة الكبيرة بتدخل من الجنب بموشن بلَر أفقي تقيل وتقف بسلاسة.
-   - الكلمة المايلة بتتكتب بسن قلم منوّر وشرار صغير.
-   - التقليب: الكبسولة بتتقفل لمربع صغير فيه علامة ✓، السطر بيعمل جليتش، الكلمة القديمة تصغر وتقع والجديدة تكبر من بلَر، وحلقة لايم بتتمدد من الكلام لحد ما تبقى مثمّن كبير وتخفت.
-   - الخروج: السطور الصغيرة تتسحب للجنب وتولّع لايم، وبعدين قطع على كارت أسود (نقط خفيفة + توهج لايم): المجموعة كلها داخلة من الجنب بموشن بلَر، والكلمة الكبيرة متدرجة أبيض ← لايم، وفيه قوسين بيلفّوا.
-   - الختام: رجوع عليه بزووم وبلَر، والكلمة الأخيرة بتنزل كبيرة ومغبّشة وتقعد، و٣ فقاعات بتطير وتستقر.
-4. الكاميرا: حركة إيد خفيفة طول الوقت، زووم بطيء، وكل نقلة بزووم سريع وموشن بلَر وفوكس بيروح ويرجع مرة واحدة.
-5. الختام: كارت &quot;تفاصيل المونتاج&quot; فيه جريد 3x3 من مشاهد الفيديو نفسه + سطر الكومنت بتاعي. المحتوى فوق، والربع اللي تحت فاضي.
-6. الصوت: مؤثرات على كل دخلة، تحت الموسيقى بتاعتي [assets/music.wav].
-
-الطريقة: الأول اعمل خطة البيتات بأرقام الفريمات، ورندرلي صورة ثابتة لكل بيت قبل ما تحرّك حاجة. بعد موافقتي ارندر الفيديو.</pre></div>
-  <div class="eye" id="s3-prompt-b">PROMPT B · COPY IT 1:1</div><h2 class="sec">انسخ reference.mp4 طبق الأصل</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" data-for="pb3">انسخ</button></div>
-<pre id="pb3">عندي فيديو مرجعي reference.mp4 (الديمو ده — من غير صوت) ولقطتي assets/clip.mp4. عايزك تنسخ المونتاج ١:١ على لقطتي — نفس التوقيت بالفريم، نفس التكوين، نفس دخلة كل كلمة — بكلامي أنا.
-
-1. قطّع reference.mp4 لفريمات 30fps، واعمل شيتات مقصوصة على منطقة الكلام لكل دخلة (فريم ورا فريم)، واكتب REF.md: لكل كلمة وعنصر = فريم البداية والنهاية، نوع الدخلة بالظبط (اتجاه، بلَر، سكيل، ماسك)، المكان والحجم نسبةً للكادر، والألوان من الفريمات. ومعاها الكاميرا فريم بفريم (زووم، موشن بلَر، فوكس).
-2. قيس مكان الراس وحجم الشخص في الريفرنس وفي لقطتي، وكبّر/حرّك لقطتي لحد ما الراس تيجي في نفس المكان.
-3. لو لقطتي أقصر من الريفرنس، بطّأها بإنترپوليشن (minterpolate)، مش تكرار فريمات.
-4. اقصص الشخص بـ bria-rmbg على الفريم بحجمه الكامل.
-5. ابني edit.html بدالة render(t). بعد كل دخلة رندر شيت فريمات (ريفرنس | نسختي) لنفس الفريمات، واكتب الفروق وصلّحها لحد ما تتطابق.
-6. المؤثرات على نفس فريمات الظهور في الريفرنس، والموسيقى بتاعتي تحت.
-7. في الآخر: الريل، ونسخة من غير صوت.
-الكلام بتاعي: [...]</pre></div>
+<!--GATE:3 locked until 2026-12-04T13:00:00+04:00-->
+<div class="locked tlock" data-n="3" hidden><div class="lic">🎁</div><h2>البرومبتين والملفات بيفتحوا ببلاش بعد</h2><b class="cd big" data-t="2026-12-04T13:00:00+04:00"></b><p>الأعضاء بياخدوهم دلوقتي من جوه النادي على Whop.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$ وخدهم دلوقتي</a><a class="btn ghost" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">🔑 أنا عضو</a></div>
   <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><div class="seats" data-taken="0" data-total="30"><div class="bar"><span></span></div><small></small></div><p class="freel">المجاني لأي حد: <a href="#style-01">٠١ لوح الجلاس</a> · <a href="#style-02">٠٢ قبل وبعد</a> · <a href="#style-03">٠٣ سبوت لايت</a> · <a href="#style-04">٠٤ كليبات بتلف</a> · <a href="#style-05">٠٥ الكارت الأبيض</a></p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
   <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
 </div>
@@ -418,41 +380,8 @@ h2.sec{font:900 clamp(28px,5vw,40px)/1.15 var(--ar);color:var(--ink);margin:0 0 
   <div class="eye">THE EDIT, SECOND BY SECOND</div><h2 class="sec">المونتاج ثانية بثانية</h2>
   <div class="nums"><div><b>0</b><span>كيفريم بإيدك</span></div><div><b>24s</b><span>المونتاج (والريل 28.5s بالكارت الأخير)</span></div><div><b>1</b><span>لقطة خام + صوت</span></div><div><b>2</b><span>برومبت: الستايل أو نسخة ١:١</span></div></div><ol class="tl"><li><span class="t">0.0–1.8 s</span><div><p>إنت بتعمل <b>نتايج</b> تجنّن | «إنت بتعمل» بتظهر كلمة كلمة من بلَر. <b>«نتايج»</b> بتطلع ورا الراس نور دافي مغبّش وتوضح لحد ما تبقى سودا تقيلة. ٤ كروت قبل وبعد بتدخل من الشمال واحد ورا التاني بحركة wobble، وبتتهز خفيف. زووم داخل بطيء.</p></div></li><li><span class="t">1.8–2.1 s</span><div><p>— | <b>نقلة:</b> الكادر كله بيغبّش، والكروت بتطير ناحية العدسة كبيرة ومغبّشة.</p></div></li><li><span class="t">2.1–4.9 s</span><div><p>طب ليه <b>محتواك</b>… شكله عادي؟ | ٨ كروت كليبات بتطير من العدسة وتقعد قوس قدّام الكرسي (اللي في النص الأكبر، والجنب أصغر ومايلين). <b>«محتواك»</b> برتقاني بيطلع من نور. ومع «عادي؟» الكلمة بتفقد لونها وتميل وتنزل، والكروت بتنزل وألوانها تبهت (إحساس الزعل والسؤال).</p></div></li><li><span class="t">4.9–5.3 s</span><div><p>إحنا مع كلود… | قطع على لقطة مغبّشة، والفوكس بيرجع (rack focus).</p></div></li><li><span class="t">5.4–7.2 s</span><div><p>بنحوّل <b>فيديوهاتك</b> العادية | كاميرا على ترايبود بتدخل من اليمين بموشن بلَر وتقف قدّامه، وشاشتها فيها هو لايف. «بنحوّل / <b>فيديوهاتك</b> / العادية» داخلين معاها.</p></div></li><li><span class="t">7.2–7.9 s</span><div><p>لريلز… | موبايل في إيد بيدخل من الشمال ويب بموشن بلَر، والترايبود بيغبّش وراه. شاشة الموبايل فيها الريل نفسه خلصان (أول مشهد).</p></div></li><li><span class="t">7.9–9.2 s</span><div><p>بتكسّر <b>الدنيا</b> | رجوع على لقطة متوسطة. «لريلز بتكسّر» كلمة كلمة، و<b>«الدنيا»</b> نور ← أسود، وبعدين الكلام كله بيختفي ببلَر.</p></div></li><li><span class="t">9.2–11.3 s</span><div><p>وبتخلّي كل شغلك يلمع. | كارت كبير لدكتور أسنان بيكشف على مريضة بيدخل ويب من الشمال. على اليمين عمود كلام ظاهر شفاف من الأول، وكل كلمة بتنوّر لما تتقال. «يلمع.» بتتحوّل لدهب، ولمعة بيضا بتعدّي عليها وعلى الكارت، ومعاها وهج ونجوم صغيرة بتلمع، وبتكبر شوية، واللمعة بتكمّل لحد بعد القطع بشوية.</p></div></li><li><span class="t">11.3–15.4 s</span><div><p>قطعات ناعمة، مؤثرات صوت، <b>كابشن</b> واضح، وإيقاع سريع | فوكس بيرجع، وتاجات بيضا بتطلع من جسمه للخارج واحدة واحدة. مع «كابشن» الكلمة بتطلع كبيرة ورا الراس، ومع «إيقاع سريع» بتصغر بسرعة وتطير بره الكادر لفوق بموشن بلَر.</p></div></li><li><span class="t">15.4–16.7 s</span><div><p>كل ثانية <b>بتبيع</b> | التاجات بتختفي على قطع أقرب، و«بتبيع» نور ← أسود.</p></div></li><li><span class="t">16.7–19.5 s</span><div><p>لو إنت <b>دكتور</b>… وعايز تكبّر <b>جمهورك</b> | تاج صغير على صدره بيكبر لكارت بروفايل (your.clinic)، والأرقام بتعدّ طول الجملة. «دكتور» أسود، و<b>«جمهورك»</b> دهبي متدرج.</p></div></li><li><span class="t">19.5–20.2 s</span><div><p>ده <b>ليك</b> | لقطة مغبّشة والفوكس بيرجع، و«ليك» نور ← أسود.</p></div></li><li><span class="t">20.2–24.0 s</span><div><p>اكتب «نادي المونتاج»… | خانة كومنت بتطلع من تحت، و«نادي المونتاج» بتتكتب حرف حرف، وبعدين بتتبعت (تاج أسود بيطير لفوق)، ورد «هبعتلك البرومبت ببلاش 🎁» بيطلع.</p></div></li><li><span class="t">24.0–28.5 s</span><div><p>— | «تفاصيل المونتاج»: جريد ٣×٣ من مشاهد الفيديو نفسه + «اكتب «نادي المونتاج» وخد برومبت الفيديو ده ببلاش». الربع اللي تحت فاضي.</p></div></li></ol>
   <div class="eye">STYLE RULES</div><h2 class="sec">اللي بيخليه شيك</h2><div class="four"><div><span><b>الطبقات:</b> الفوتدج ← كارت العيادة ← الكلام الكبير ← الشخص المقصوص (والكرسي معاه) ← الكروت والتاجات والكارت. الكلمة الكبيرة ورا الراس، والراس بتغطي جزء منها.</span></div><div><span><b>دخلة الكلمة الكبيرة دايماً «نور ← لون»:</b> بتبدأ نور دافي مغبّش وتتحول لكلمة صلبة في حوالي ٠٫٣ ثانية. السطر الصغير بيظهر كلمة كلمة من بلَر، من غير سلايد.</span></div><div><span><b>كل حاجة مربوطة بالصوت:</b> كل كلمة بتظهر على فريم نطقها (توقيت Whisper)، مش على ثواني ثابتة.</span></div><div><span><b>الكاميرا دايماً حية:</b> حركة إيد خفيفة طول الوقت وزووم بطيء. كل قطع يا إما فوكس بيرجع من غباش، يا ويب بموشن بلَر، يا الكلام بيختفي ببلَر قبله.</span></div><div><span><b>العناصر بتدخل بإحساس:</b> الكروت بـwobble (بتعدّي مكانها شوية وترجع)، والتاجات بتطلع من الجسم للخارج.</span></div><div><span><b>القص نضيف:</b> bria-rmbg على الفريم بحجمه الكامل، والكرسي جزء من الشخص المقصوص.</span></div></div>
-  <div class="eye">THE FILES</div><h2 class="sec">المونتاج النهائي</h2>
-  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 24.0 ثانية · من غير صوت</small></div><a class="getb" href="media/style04-reference.mp4" download="reference.mp4">تحميل</a></div>
-  <div class="eye" id="s4-prompt-a">PROMPT A · THIS EXACT STYLE</div><h2 class="sec">الستايل ده على شغلك</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" data-for="pa4">انسخ</button></div>
-<pre id="pa4">إنت المونتير والموشن ديزاينر بتاعي. عايزك تعمل ريل رأسي 1080x1920، 30fps، كله بالكود — من غير After Effects ومن غير keyframes بإيدي.
-
-الأدوات: Python + ffmpeg، وWhisper لتوقيت كل كلمة في صوتي، وrembg بموديل bria-rmbg لقص الشخص (والكرسي) فريم بفريم على الحجم الكامل، وصفحة HTML واحدة فيها دالة render(t) بتترندر فريم فريم بـ Playwright/Chrome، وffmpeg يجمّع الصورة والصوت.
-
-الخام: assets/clips/*.mp4 (لقطات للشخص قاعد على كرسي وبيتكلم، نفس القعدة) + assets/voice.mp3 (الكلام كله).
-1. طلّع توقيت كل كلمة من voice.mp3 ومن كل كليب، واعمل time-warp للكليبات على الصوت عشان الشفايف تمشي معاه، وطلّع فريمات 30fps.
-2. الكلام بيتقسم لبيتات، وكل بيت = سطر صغير (Rubik 400، كلمة كلمة من بلَر) + كلمة كبيرة واحدة (Rubik 900) ورا الراس، بتدخل &quot;نور ← لون&quot;: نور دافي مغبّش يتحول لكلمة صلبة في ٠٫٣ ثانية، وتختفي ببلَر قبل البيت اللي بعده. ألوان الكلمة الكبيرة: أسود، أو برتقاني متدرج، أو دهبي متدرج على الكلمة المهمة.
-3. العناصر على الكلمات (عربي RTL):
-   - كروت صور (حواف مدورة، إطار أبيض، ضل) بتدخل بـwobble في عمود جنبه، وبعدين تطير ناحية العدسة مغبّشة كنقلة.
-   - قوس من ٨ كروت كليبات قدّام الكرسي (النص أكبر والجنب أصغر ومايل) بيطير من العدسة ويقعد ويتهز خفيف.
-   - كاميرا على ترايبود (PNG شفاف، شاشتها بتعرض الفريم لايف) بتدخل من الجنب بموشن بلَر، وبعدها موبايل في إيد بيدخل ويب من الناحية التانية وشاشته فيها أول مشهد من الريل نفسه.
-   - كارت صورة كبير بيدخل ويب، وجنبه عمود كلام ظاهر شفاف وكل كلمة بتنوّر لما تتقال.
-   - تاجات بيضا (pills) بأيقونة بتطلع من الجسم للخارج على كل كلمة في ليستة.
-   - كارت بروفايل بأرقام بتعدّ، وفي الآخر خانة كومنت الكلمة فيها بتتكتب حرف حرف وتتبعت، ورد بيطلع.
-4. الكاميرا: حركة إيد خفيفة وزووم بطيء طول الوقت. لكل قطع: فوكس بيرجع من غباش، أو ويب بموشن بلَر. لو هتعمل لقطة أوسع من الكادر الأصلي، متكبّرش أقل من ١٠٠٪ (الحواف هتبان).
-5. الختام: كارت &quot;تفاصيل المونتاج&quot; فيه جريد 3x3 من مشاهد الفيديو + سطر الكومنت بتاعي. المحتوى فوق، والربع اللي تحت فاضي.
-6. الصوت: صوتي فوق، ومؤثرات (whoosh / pop / لمعة / تكتكة كتابة) على كل دخلة، والموسيقى بتاعتي [assets/music.wav] واطية تحتها.
-
-الكلام بتاعي: [اكتب جملك هنا، وحدد الكلمة الكبيرة في كل جملة]
-
-الطريقة: الأول اكتبلي جدول البيتات (الكلمة ← الوقت ← العنصر)، ورندرلي صورة ثابتة لكل بيت قبل ما تحرّك حاجة. بعد موافقتي ارندر الفيديو.</pre></div>
-  <div class="eye" id="s4-prompt-b">PROMPT B · COPY IT 1:1</div><h2 class="sec">انسخ reference.mp4 طبق الأصل</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" data-for="pb4">انسخ</button></div>
-<pre id="pb4">عندي فيديو مرجعي reference.mp4 (الديمو ده — من غير صوت) ولقطاتي assets/clips/ وصوتي assets/voice.mp3. عايزك تنسخ المونتاج ١:١ — نفس ترتيب البيتات، نفس دخلة كل كلمة وكل عنصر، نفس حركة الكاميرا — بكلامي أنا وعلى توقيت صوتي.
-
-1. قطّع reference.mp4 لفريمات 30fps واعمل contact sheets (فريم ورا فريم) لكل دخلة. اكتب REF.md: لكل كلمة وعنصر = فريم البداية والنهاية، نوع الدخلة بالظبط (نور ← لون، بلَر، wobble، ويب)، المكان والحجم نسبةً للكادر، والألوان من الفريمات. ومعاها الكاميرا فريم بفريم.
-2. طلّع توقيت كل كلمة في صوتي (Whisper) واربط كل بيت من الريفرنس بالكلمة المقابلة في كلامي بدل ثواني الريفرنس.
-3. زامن شفايف لقطاتي على صوتي (time-warp على توقيت الكلمات)، وقص الشخص والكرسي بـ bria-rmbg على الحجم الكامل.
-4. ابني edit.html بدالة render(t) واعرضلي صور ثابتة جنب فريمات الريفرنس لكل بيت قبل الفيديو. بعد موافقتي ارندر الريل + نسخة من غير صوت.
-
-قواعد: الكلمة الكبيرة ورا الراس والراس تغطي جزء منها؛ مفيش fade عادي؛ الربع اللي تحت فاضي في الكارت الأخير.</pre></div>
+<!--GATE:4 locked until 2026-12-05T13:00:00+04:00-->
+<div class="locked tlock" data-n="4" hidden><div class="lic">🎁</div><h2>البرومبتين والملفات بيفتحوا ببلاش بعد</h2><b class="cd big" data-t="2026-12-05T13:00:00+04:00"></b><p>الأعضاء بياخدوهم دلوقتي من جوه النادي على Whop.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$ وخدهم دلوقتي</a><a class="btn ghost" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">🔑 أنا عضو</a></div>
   <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
   <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
 </div>
@@ -468,37 +397,8 @@ h2.sec{font:900 clamp(28px,5vw,40px)/1.15 var(--ar);color:var(--ink);margin:0 0 
   <div class="eye">THE EDIT, SECOND BY SECOND</div><h2 class="sec">المونتاج ثانية بثانية</h2>
   <div class="nums"><div><b>0</b><span>كيفريم بإيدك</span></div><div><b>24.5s</b><span>المونتاج (والريل 29s بالكارت الأخير)</span></div><div><b>0</b><span>تصوير: صوت + سكريبت بس</span></div><div><b>2</b><span>برومبت: الستايل أو نسخة ١:١</span></div></div><ol class="tl"><li><span class="t">0.0–0.9 s</span><div><p>شاشة برنامج مونتاج، الكارت شغّال في الـ viewer ← زووم جوّه الـ viewer مع فوكس بيروح وييجي ← البرنامج يبقى خلفية مغبّشة والكارت يستقر.</p></div></li><li><span class="t">0.9–3.0 s</span><div><p><b>«الدقّة»</b> كبيرة ← «الدقّة هي <b>الفخامة</b>»، مثلثين تيل في الركنين، ضرس 3D طاير في الفورجراوند. الكاميرا بتسحب لورا.</p></div></li><li><span class="t">3.0–4.0 s</span><div><p>whip لفوق ← عقرب ساعة وقوس بنقط: «لإن <b>كل ثانية</b>».</p></div></li><li><span class="t">4.0–5.2 s</span><div><p>whip لفوق ← «الناس <b>بتضيّعها</b>» وصف عيون بيطلع من النص للأطراف.</p></div></li><li><span class="t">5.2–6.7 s</span><div><p>whip للجنب ← «تايهة بين الريفيوهات» بتتكشف، نجوم شفافة وراها، ٣ كروت ريفيوهات، وبادج نجوم 3D.</p></div></li><li><span class="t">6.7–7.4 s</span><div><p>زووم جوّه ← عداد دايري من ٥ لـ <b>١٥</b> «هي لحظة».</p></div></li><li><span class="t">7.4–11.2 s</span><div><p>زووم لبرّه ← ٣ أشكال سداسية بأيقونات متوصّلة بخطوط: <b>بتخسر مرضى · بتخسر ثقة · بتخسر حجوزات</b>، وأدوات أسنان 3D.</p></div></li><li><span class="t">11.2–13.9 s</span><div><p>whip ← «العيادات» ← «كسبانة» ← «السوق.» ← <b>«مش مزعجة.»</b> بخط نسخ.</p></div></li><li><span class="t">13.9–20.4 s</span><div><p>زووم جوّه ← كبسولات بتطلع مع كل كلمة: أنضف · أذكى · أبسط · بتشيل الزحمة · بتوصّل قيمتها أسرع · بتخلّي الحجز سهل.</p></div></li><li><span class="t">20.4–24.4 s</span><div><p>«لإن الدقّة مش رفاهية» بتتكتب ← «رفاهية» بتتزق رمادي، <b>«دي استراتيجية.»</b> ودايرة بتترسم حواليها.</p></div></li><li><span class="t">24.4–29.0 s</span><div><p>كارت «تفاصيل المونتاج» (جريد ٣×٣ + سطر الكومنت).</p></div></li></ol>
   <div class="eye">STYLE RULES</div><h2 class="sec">اللي بيخليه شيك</h2><div class="four"><div><span><b>كل بيت مربوط بكلمة في الصوت:</b> فرّغ بتوقيت الكلمات، وخلّي كل عنصر يظهر على الكلمة بتاعته بالظبط.</span></div><div><span><b>الكاميرا عمرها ما بتقف:</b> كل مشهد فيه زووم بطيء (لجوّه أو لبرّه أو جانبي) + نفَس يد خفيف.</span></div><div><span><b>النقلات حركة كاميرا:</b> whip بلور في اتجاه الحركة، أو زووم بيعدّي جوه المشهد — ومع كل زووم «فوكس بيروح وييجي».</span></div><div><span><b>ظهور الكلام سينمائي:</b> مسح ناعم من اليمين للشمال + بلور بيروح + طلعة صغيرة.</span></div><div><span><b>لون واحد مميز</b> (هنا تيل غامق) على أبيض، وخط نسخ لكلمة واحدة في كل جملة للتباين.</span></div><div><span><b>عناصر 3D في الفورجراوند</b> بتتمايل ببطء وعليها بلور خفيف (عمق).</span></div><div><span><b>الصوت أولاً:</b> المؤثرات على نفس لحظات الظهور، والموسيقى بتوطى لوحدها تحت الكلام.</span></div></div>
-  <div class="eye">THE FILES</div><h2 class="sec">المونتاج النهائي</h2>
-  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 24.5 ثانية · من غير صوت</small></div><a class="getb" href="media/style05-reference.mp4" download="reference.mp4">تحميل</a></div>
-  <div class="eye" id="s5-prompt-a">PROMPT A · THIS EXACT STYLE</div><h2 class="sec">الستايل ده على شغلك</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" data-for="pa5">انسخ</button></div>
-<pre id="pa5">إنت المونتير والموشن ديزاينر بتاعي. عايز ريل رأسي 1080x1920، 30fps، كله بالكود — من غير تصوير، من غير After Effects، ومن غير keyframes بإيدي.
-
-الأدوات: Python + ffmpeg، صفحة HTML واحدة فيها دالة render(t) بترسم الفريم في الوقت t وتترندر فريم فريم بـ Playwright/Chrome، وffmpeg يجمّع الصوت.
-
-الخام: assets/voice.mp3 (صوتي) + السكريبت ده: [الصق السكريبت]
-العناصر: assets/*.png (عناصر 3D شفافة) · الموسيقى: [assets/music.wav] · المؤثرات: [assets/sfx/*.wav]
-اللون المميز: [مثلاً تيل #0E7C74] · الخط: عربي نضيف (Rubik مثلاً) + خط نسخ (Amiri) لكلمة واحدة في الجملة.
-
-1. فرّغ الصوت بتوقيت كل كلمة، وقسّم السكريبت لـ 8-10 بيتات. لكل بيت اقترح عنصر بصري بسيط يشرح الجملة (كلمة كبيرة، عداد، أيقونات متوصّلة، كبسولات، كروت…).
-2. الشكل: كارت أبيض رأسي، كلام أسود، لون مميز واحد. كل عنصر يظهر على الكلمة بتاعته بالظبط.
-3. الكاميرا عمرها ما تقف: زووم بطيء جوّه كل مشهد (بالتبادل لجوّه/لبرّه/جانبي) + حركة إيد خفيفة. النقلات = whip ببلور في اتجاه الحركة أو زووم بيعدّي جوّه المشهد، ومع كل زووم فوكس بيروح وييجي.
-4. ظهور الكلام: مسح ناعم من اليمين للشمال + بلور بيروح + طلعة صغيرة. الكبسولات تيجي واحدة واحدة مع الكلام.
-5. حط عنصر 3D شفاف في الفورجراوند في 3-4 مشاهد، بيتمايل ببطء وعليه بلور خفيف.
-6. البداية (أول ثانية): شاشة برنامج مونتاج والفيديو شغّال في الـ viewer، وزووم لجوّه لحد ما الكارت يملا مكانه.
-7. الآخر: كارت &quot;تفاصيل المونتاج&quot; بجريد 3x3 من مشاهد الفيديو + سطر الكومنت بتاعي، والربع اللي تحت فاضي.
-8. الصوت: صوتي عالي، المؤثرات على لحظات الظهور وواطية، والموسيقى بتوطى تحت الكلام (sidechain)، -14 LUFS.
-
-الأول ورّيني خطة البيتات وصورة ثابتة لكل بيت قبل ما تحرّك أي حاجة.</pre></div>
-  <div class="eye" id="s5-prompt-b">PROMPT B · COPY IT 1:1</div><h2 class="sec">انسخ reference.mp4 طبق الأصل</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" data-for="pb5">انسخ</button></div>
-<pre id="pb5">عندي reference.mp4 (الديمو ده — من غير صوت) وصوتي assets/voice.mp3 والسكريبت بتاعي. انسخ المونتاج ١:١ على صوتي.
-
-1. قطّع reference.mp4 لفريمات 30fps واعمل REF.md: كل بيت (بداية/نهاية بالفريم)، نوع النقلة (whip لفوق/للجنب، زووم لجوّه/لبرّه)، الزووم جوّه كل مشهد، أماكن ومقاسات الكلام والعناصر، الألوان، وطريقة ظهور الكلام (المسح + البلور).
-2. فرّغ صوتي بتوقيت الكلمات، وطابق كل بيت على الجملة المقابلة في سكريبتي — العنصر يظهر على الكلمة.
-3. ابني edit.html بدالة render(t) بيت ببيت، وبعد كل بيت اعمل صورة جنب صورة (الريفرنس | نسختي) واكتب الفروق في DIFF.md وصلّحها.
-4. المؤثرات على نفس لحظات الظهور، والموسيقى بتاعتي تحت الصوت.
-5. في الآخر: فيديو مقارنة جنب بعض، والريل النهائي، والشوكيس.</pre></div>
+<!--GATE:5 locked until 2026-12-06T13:00:00+04:00-->
+<div class="locked tlock" data-n="5" hidden><div class="lic">🎁</div><h2>البرومبتين والملفات بيفتحوا ببلاش بعد</h2><b class="cd big" data-t="2026-12-06T13:00:00+04:00"></b><p>الأعضاء بياخدوهم دلوقتي من جوه النادي على Whop.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$ وخدهم دلوقتي</a><a class="btn ghost" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">🔑 أنا عضو</a></div>
   <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><div class="seats" data-taken="0" data-total="30"><div class="bar"><span></span></div><small></small></div><p class="freel">المجاني لأي حد: <a href="#style-01">٠١ لوح الجلاس</a> · <a href="#style-02">٠٢ قبل وبعد</a> · <a href="#style-03">٠٣ سبوت لايت</a> · <a href="#style-04">٠٤ كليبات بتلف</a> · <a href="#style-05">٠٥ الكارت الأبيض</a></p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
   <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
 </div>
@@ -561,52 +461,8 @@ h2.sec{font:900 clamp(28px,5vw,40px)/1.15 var(--ar);color:var(--ink);margin:0 0 
   <div class="eye">THE EDIT, SECOND BY SECOND</div><h2 class="sec">المونتاج ثانية بثانية</h2>
   <div class="nums"><div><b>٢</b><span>صورتين بس</span></div><div><b>٣</b><span>حركات</span></div><div><b>٢١ث</b><span>الريل</span></div><div><b>٠</b><span>keyframes بإيدك</span></div></div><ol class="tl"><li><span class="t">0.0–3.1 s</span><div><p>لو إنت <b>دكتور</b>… أو <b>مونتير</b> شغّال في المجال <b>الطبّي</b> | شات كلود جوه كارت جلاس. الصورتين بيترفعوا واحدة ورا التانية (pop)، والبرومبت بيتكتب حرف حرف ومعاه بلوك Procedure / Doctor، وبعدين بيتبعت ورد كلود بيطلع. فوق: سطر صغير + كلمة كبيرة بتدخل من بلَر وبتصغر لمكانها.</p></div></li><li><span class="t">3.1–3.4 s</span><div><p>— | <b>ويب زووم</b> جوه صورة «قبل» في الشات ببلَر.</p></div></li><li><span class="t">3.3–4.9 s</span><div><p>وبتحتاج تعرض <b>صور شغلك</b> | <b>الحركة ١:</b> موبايل 3D بيطلع من تحت بارتداد مطاطي (elastic) ولفّة خفيفة، وشاشته فيها صورة «قبل» وخلفها نفس الصورة مغبّشة.</p></div></li><li><span class="t">4.9–5.3 s</span><div><p><b>قبل وبعد</b> | بادج «قبل» على الشمال، وبعدين بادج «بعد» على اليمين (pop).</p></div></li><li><span class="t">5.3–7.5 s</span><div><p>البرومبت ده هيدّيلك <b>النتيجة دي</b> | <b>الحركة ٢:</b> خط منوّر بزرار ‹ › بيمشي من اليمين للشمال ويكشف «بعد» وراه. بيقف عند النص، ويرجع سنة صغيرة، وبعدين يكمّل للآخر مع كلمة «النتيجة».</p></div></li><li><span class="t">7.9–8.6 s</span><div><p>الجامدة دي | <b>الحركة ٣:</b> الصورتين بيطلعوا من الموبايل ويطيروا بره الكادر (قبل لفوق شمال، بعد لفوق يمين) بموجة تموّج الصورة (wave)، والموبايل بينزل ويختفي.</p></div></li><li><span class="t">8.6–9.9 s</span><div><p>كل اللي عليك… | الصورتين راجعين من بره الكادر ويقعدوا فوق بعض بارتداد: «قبل» ورا ومايلة وبتتحوّل أبيض وأسود، و«بعد» قدّام بالألوان. بعدين بيتمايلوا بهدوء.</p></div></li><li><span class="t">10.2–14.0 s</span><div><p>تكتب <b>اسم الإجراء</b>، وترفع <b>صورتين</b> قبل وبعد، و<b>اسم الدكتور</b> | ٣ تاجات بعلامة ✓ بتطلع فوق واحدة واحدة مع الكلام. <b>VENEERS</b> بتتكتب حرف حرف مع «اسم الإجراء»، وتحتها *Hollywood Smile*، والكروت بتنبض مع «صورتين»، و<b>by Dr. Name</b> بتتكتب مع «اسم الدكتور».</p></div></li><li><span class="t">14.0–17.5 s</span><div><p>اكتب «نادي المونتاج»… وهبعتلك البرومبت <b>ببلاش</b> | الكروت بتطلع لفوق شوية، وخانة كومنت بتطلع من تحت و«نادي المونتاج» بتتكتب فيها وتتبعت.</p></div></li><li><span class="t">17.9–21.0 s</span><div><p>— | «تفاصيل المونتاج»: جريد ٣×٣ من مشاهد الفيديو نفسه + «اكتب «نادي المونتاج» وخد برومبت الفيديو ده ببلاش».</p></div></li></ol>
   <div class="eye">STYLE RULES</div><h2 class="sec">اللي بيخليه شيك</h2><div class="four"><div><span><b>العمق = ألواح جلاس حقيقية</b> قدّام الموبايل ووراه: شفافة وعليها blur للي وراها (backdrop-filter)، وفيها لمعة بتعدّي، وكل لوح بيتحرك بسرعة مختلفة (parallax).</span></div><div><span><b>الكاميرا عمرها ما بتقف:</b> push-in بطيء طول الريل + حركة إيد خفيفة + punch صغير مع بلَر على كل حركة.</span></div><div><span><b>كل حاجة مربوطة بالصوت:</b> كل دخلة على فريم نطق كلمتها (Whisper)، مش على ثواني ثابتة.</span></div><div><span><b>الخط اللي بيكشف الفرق لازم «يفكّر»:</b> يقف عند النص ويرجع سنة قبل ما يكمّل. ده اللي بيخلّي العين تقارن.</span></div><div><span><b>الختام دايماً:</b> «قبل» أبيض وأسود ورا، و«بعد» بالألوان قدّام، والاسم تحتهم بخط تقيل.</span></div><div><span><b>الألوان theme واحد:</b> غيّر اللون من مكان واحد (أصفر / بنفسجي / لونك)، وكل الخطوط والبادجات بتتغير معاه.</span></div></div>
-  <div class="eye">THE FILES</div><h2 class="sec">المونتاج النهائي</h2>
-  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 17.7 ثانية · من غير صوت</small></div><a class="getb" href="media/style02-reference.mp4" download="reference.mp4">تحميل</a></div>
-  <div class="eye" id="s2-prompt-a">PROMPT A · THIS EXACT STYLE</div><h2 class="sec">الستايل ده على شغلك</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" data-for="pa2">انسخ</button></div>
-<pre id="pa2">إنت المونتير والموشن ديزاينر بتاعي. عايزك تعمل ريل رأسي 1080x1920، 30fps، كله بالكود — من غير After Effects ومن غير keyframes بإيدي.
-
-اللي هتغيّره كل مرة (عدّل السطور دي بس):
-Procedure: VENEERS
-Second line: Hollywood Smile
-Doctor: Dr. Name
-Before: assets/before.jpg
-After: assets/after.jpg
-Voice: assets/voice.mp3   (اختياري)
-Colour: yellow   (yellow = خلفية #fbd115 وكتابة سودا · purple = خلفية #160c2c وإضاءة لافندر #cfc3fb وعنوان كورال #d9705a)
-
-الأدوات: Python + ffmpeg، وWhisper لتوقيت كل كلمة في الصوت، وصفحة HTML واحدة فيها دالة render(t) بتترندر فريم فريم بـ Playwright/Chrome، وffmpeg يجمّع الصورة والصوت.
-
-المشاهد (عربي RTL، الخطوط Rubik، والسطر التاني Cormorant Garamond مايل):
-1. شات كلود جوه كارت جلاس: الصورتين بيترفعوا كمرفقات (pop)، والبرومبت بيتكتب حرف حرف ومعاه بلوك Procedure/Doctor، ويتبعت، ورد قصير يطلع. بعدين ويب زووم جوه صورة &quot;قبل&quot; ببلَر.
-2. الحركة ١: موبايل 3D (حواف مدورة، جزيرة سودا، لمعة على الشاشة) بيطلع من تحت بارتداد elastic ولفّة خفيفة. الشاشة: صورة &quot;قبل&quot; بعرض الشاشة، وخلفها نفس الصورة مغبّشة. بادج &quot;قبل&quot; شمال و&quot;بعد&quot; يمين.
-3. الحركة ٢: خط منوّر بزرار ‹ › بيمشي من اليمين للشمال ويكشف &quot;بعد&quot; (clip-path). يقف عند ٥٠٪، يرجع لـ ٦٠٪، وبعدين يكمّل لـ ٠٪.
-4. الحركة ٣: الصورتين يطيروا بره الكادر بموجة (SVG feTurbulence + feDisplacementMap، الـ scale بيطلع من ٠ لـ ١٤٠ وينزل)، والموبايل ينزل ويختفي.
-5. الختام: الصورتين يرجعوا كارتين بارتداد — &quot;قبل&quot; ورا ومايلة وأبيض وأسود، و&quot;بعد&quot; قدّام بالألوان — وتحتهم الإجراء (Rubik 900 كبير) والسطر التاني والدكتور (by Dr. Name)، كل واحد بيتكتب حرف حرف.
-6. فوق: سطر صغير + كلمة كبيرة لكل جملة بتدخل من بلَر وتصغر لمكانها، والكلمة المهمة متعلّم عليها.
-7. العمق: ٤ ألواح جلاس حقيقية (backdrop-filter blur + لمعة بتعدّي)، ٢ ورا الموبايل و٢ قدّامه، بسرعات مختلفة.
-8. الكاميرا: push-in بطيء + حركة إيد خفيفة + punch صغير مع بلَر على كل حركة.
-9. الختام الأخير: كارت &quot;تفاصيل المونتاج&quot; فيه جريد 3x3 من مشاهد الفيديو + سطر الكومنت بتاعي. وسطر صغير &quot;صور توضيحية&quot; لو الصور مش حقيقية.
-10. الصوت: صوتي فوق، ومؤثرات متولّدة بالكود (whoosh / pop / تكتكة كتابة / رنة طالعة مع الخط / ضربة bass مع الكروت)، والموسيقى بتاعتي [assets/music.wav] واطية تحتها.
-
-الكلام بتاعي: [اكتب جملك هنا، أو سيبه فاضي لو من غير صوت]
-
-الطريقة: الأول اعرضلي جدول الحركات (الكلمة ← الوقت ← الحركة)، ورندرلي صورة ثابتة لكل حركة قبل ما تحرّك حاجة. بعد موافقتي ارندر الفيديو. اسم الإجراء واسم الدكتور واللون لازم يتغيروا من البلوك اللي فوق بس.</pre></div>
-  <div class="eye" id="s2-prompt-b">PROMPT B · COPY IT 1:1</div><h2 class="sec">انسخ reference.mp4 طبق الأصل</h2>
-  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" data-for="pb2">انسخ</button></div>
-<pre id="pb2">عندي فيديو مرجعي reference.mp4 (الديمو ده — من غير صوت، بالأصفر أو بالبنفسجي) وصورتين assets/before.jpg و assets/after.jpg وصوتي assets/voice.mp3 (اختياري). عايزك تنسخ المونتاج ١:١ — نفس الحركات الـ ٣، نفس التوقيتات، نفس الألوان والخطوط — بصوري واسمي.
-
-Procedure: [VENEERS]
-Second line: [Hollywood Smile]
-Doctor: [Dr. Name]
-
-1. قطّع reference.mp4 لفريمات 30fps واعمل contact sheets لكل حركة. اكتب REF.md: لكل عنصر = فريم البداية والنهاية، نوع الدخلة (elastic، back، wave، typing)، المكان والحجم نسبةً للكادر، والألوان من الفريمات. ومعاها الكاميرا فريم بفريم.
-2. لو فيه صوت: طلّع توقيت كل كلمة (Whisper) واربط كل حركة بالكلمة المقابلة بدل ثواني الريفرنس.
-3. ابني edit.html بدالة render(t) واعرضلي صور ثابتة جنب فريمات الريفرنس لكل حركة قبل الفيديو. بعد موافقتي ارندر الريل + نسخة من غير صوت.
-
-قواعد: الخط بيقف عند النص ويرجع قبل ما يكمّل؛ &quot;قبل&quot; أبيض وأسود ورا و&quot;بعد&quot; بالألوان قدّام؛ مفيش fade عادي.</pre></div>
-
+<!--GATE:2 locked until 2026-12-03T13:00:00+04:00-->
+<div class="locked tlock" data-n="2" hidden><div class="lic">🎁</div><h2>البرومبتين والملفات بيفتحوا ببلاش بعد</h2><b class="cd big" data-t="2026-12-03T13:00:00+04:00"></b><p>الأعضاء بياخدوهم دلوقتي من جوه النادي على Whop.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$ وخدهم دلوقتي</a><a class="btn ghost" href="https://whop.com/ufoca-com/ufo-style-club/" target="_blank" rel="noopener">🔑 أنا عضو</a></div>
   <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
   <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
 </div>
@@ -648,7 +504,7 @@ const TOTAL_TILES=9;
  const lockTile=x=>x.tile.replace(/<span class="tag"[^>]*>[^<]*<\/span>/,'<span class="tag lockt">🔒 للأعضاء فقط</span>');
  const MEMBERS='https://whop.com/ufoca-com/ufo-style-club/';
  // Timed styles (Naaomy 2026-12-02): clear video, NOT clickable for the public; members open it any time on Whop.
- const teaser=x=>x.tile.replace(/^<a class="tile"[^>]*>/,'<div class="tile timed">').replace(/<\/a>$/,'</div>').replace(/<span class="tag"[^>]*>[^<]*<\/span>/,'')
+ const teaser=x=>x.tile.replace(/^<a class="tile"/,'<a class="tile timed"').replace(/<span class="tag"[^>]*>[^<]*<\/span>/,'')
    .replace('<div class="cap">',`<div class="lk2"><span>🎁 يفتح ببلاش بعد</span><b class="cd" data-t="${x.unlock}"></b><a class="mem" href="${MEMBERS}" target="_blank" rel="noopener">🔑 للأعضاء</a></div><div class="cap">`);
  const soon=`<div class="tile soon"><div class="lk"><span>🔒 للأعضاء فقط</span></div></div>`;
  const tiles=[...open.sort((a,b)=>b.n-a.n).map(x=>x.tile), `<a class="tile" href="#style-01" id="t-01"><video src="media/style01.mp4" poster="media/style01.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">مجاني</span><div class="cap">لسه سهران بتمنتج بإيدك؟<small>STYLE 01 · GLASS PANEL</small></div></a>`, ...timed.sort((a,b)=>a.n-b.n).map(teaser), ...members.sort((a,b)=>a.n-b.n).map(lockTile)];
@@ -656,14 +512,16 @@ const TOTAL_TILES=9;
  const plan=(n,txt,on)=>{const l=document.getElementById('plan-'+pad(n)); if(l){l.className=on?'on':''; l.querySelector('em').textContent=txt;}};
  open.forEach(x=>plan(x.n,'متاح',true)); members.forEach(x=>plan(x.n,'للأعضاء',true));
  timed.forEach(x=>{const d=new Date(x.unlock); plan(x.n,'يفتح '+d.toLocaleDateString('ar-EG',{day:'numeric',month:'long',timeZone:'Asia/Dubai'}),false);});
- const tick=()=>{document.querySelectorAll('.cd').forEach(e=>{let s=Math.max(0,Math.floor((Date.parse(e.dataset.t)-Date.now())/1000)); if(!s){location.reload();return;}
+ const tick=()=>{[...document.querySelectorAll('.cd')].filter(e=>Date.parse(e.dataset.t)>now).forEach(e=>{let s=Math.max(0,Math.floor((Date.parse(e.dataset.t)-Date.now())/1000)); if(!s){location.reload();return;}
    const h=Math.floor(s/3600), m=Math.floor(s%3600/60), sec=s%60; e.textContent=`${pad(h)}:${pad(m)}:${pad(sec)}`;});};
  tick(); setInterval(tick,1000);
 })();
+(function(){STYLES.forEach(x=>{if(!x.unlock)return; const fut=Date.now()<Date.parse(x.unlock);
+  document.querySelectorAll(`.gate[data-n="${x.n}"]`).forEach(e=>e.hidden=fut);
+  document.querySelectorAll(`.tlock[data-n="${x.n}"]`).forEach(e=>{e.hidden=!fut;});});})();
 function route(){const h=location.hash; let n=0;
   if(['#style-01','#prompt-a','#prompt-b'].includes(h)) n=1;
   let m=h.match(/^#style-(\d\d)$/)||h.match(/^#s(\d+)-prompt-[ab]$/); if(m) n=+m[1];
-  const st=STYLES.find(x=>x.n===n); if(st&&!st.live&&st.unlock&&Date.now()<Date.parse(st.unlock)) n=0;
   const gid=n===1?'guide':'guide'+n, g=n&&document.getElementById(gid);
   document.querySelectorAll('[id^="guide"]').forEach(e=>e.hidden=true); document.getElementById('home').hidden=!!g; if(g) g.hidden=false;
   if(g&&/prompt/.test(h)){document.querySelector(h).scrollIntoView();} else window.scrollTo(0,0);}
