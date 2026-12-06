@@ -704,6 +704,51 @@ Doctor: [Dr. Name]
   <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
 </div>
 
+<div class="wrap" id="guide13" hidden>
+  <span class="pill"><i></i>ستايل 13 · برومو التطبيق · Claude</span>
+  <h1>برومو<br><em>التطبيق</em></h1>
+  <p class="lead">برومو ١٧ ثانية لتطبيق عيادة، بالطول ومالي الشاشة: الوعد ← الزرار ← النتيجة بالأرقام ← النوتيفيكيشنز ← نزّل. موشن UI نضيف من غير أي شخص، والموشن كله بالكود مع Claude Code.</p>
+  <div class="hero-v"><video src="media/style13.mp4" poster="media/style13.jpg" autoplay muted loop playsinline></video></div>
+  <p class="ai">الفيديو بالذكاء الاصطناعي</p>
+  <div class="join"><h2>دكتور ومش فاضي تعمل ده بنفسك؟</h2><p>يوفو بتصوّر وتمنتج ريلز العيادات في دبي. ابعتلنا «يوفو» على إنستجرام.</p><a class="btn" href="https://www.instagram.com/ufo.ae/" target="_blank" rel="noopener">@ufo.ae ←</a></div>
+  <div class="eye">BEFORE YOU START</div><h2 class="sec">محتاج إيه</h2><ol class="steps"><li><span class="n">1</span><div><b>Claude Code</b><small>عشان Python وffmpeg وChrome headless).</small></div></li><li><span class="n">2</span><div><b>اسم التطبيق والعيادة</b><small>، ولون أكسنت واحد (هنا أصفر #fbd115 على تيل غامق).</small></div></li><li><span class="n">3</span><div><b>٣ مزايا للتطبيق</b><small>، و٣ نوتيفيكيشنز حقيقية بيبعتها لمرضاك.</small></div></li><li><span class="n">4</span><div><b>مؤثرات صوت ناعمة</b><small>، من غير مزيكا.</small></div></li></ol>
+  <div class="locked"><div class="lic">🔒</div><h2>المونتاج ثانية بثانية وقواعد الستايل للأعضاء</h2><p>الشرح الكامل لكل ثانية في الفيديو، واللي بيخلي الستايل شيك، موجودين في صفحة الأعضاء.</p><a class="btn" href="https://ufo-club.ufocreativeagency.workers.dev/">🔑 أنا عضو، افتح الشرح</a></div>
+<div class="eye">THE FILES</div><h2 class="sec">المونتاج النهائي</h2>
+  <div class="file"><div><b>reference.mp4</b><small>المونتاج اللي هتنسخه · 1080×1920 · 17.0 ثانية · من غير صوت</small></div><a class="getb" href="media/style13-reference.mp4" download="reference.mp4">تحميل</a></div>
+  <div class="eye" id="s13-prompt-a">PROMPT A · THIS EXACT STYLE</div><h2 class="sec">الستايل ده على شغلك</h2>
+  <div class="prompt"><div class="hd"><b>PROMPT A</b><button class="copy" data-for="pa13">انسخ</button></div>
+<pre id="pa13">إنت المونتير والموشن ديزاينر بتاعي. اعمل برومو تطبيق رأسي 1080x1920، 30fps، 17ث، كله بالكود: صفحة HTML فيها render(t)، تترندر بـ Playwright، وffmpeg يجمّع الصوت (مؤثرات ناعمة بس، من غير مزيكا).
+التطبيق: [الاسم] · العيادة: [الاسم] · اللون: [أكسنت] على [خلفية غامقة] · ٣ مزايا: [..] · ٣ نوتيفيكيشنز: [عنوان + سطر]
+
+١) 0–3.1ث: هيدلاين سطرين «[الوعد]،» / «[كلمتين]» بالأكسنت، كل كلمة بلر 18→0 وscale 1.15→1. تحتها موبايل 540×1100 (radius 78، إطار غامق) بـ perspective 1600: rotateY ‎-16°→-6° + طفو sin. على الشاشة: تحية، رقم كبير بيعدّ، شارت بيترسم بـ stroke-dashoffset، كارت توجل مقفول، و٣ صفوف. آخر 0.7ث: push-in ×2 على كارت التوجل ببلر 12.
+٢) 3.1–6.2ث: نفس الكارت كبير بعرض الشاشة. تاب (دايرة بيضا) ← الزرار بيتزحلق ولونه بيبقى الأكسنت ← الحالة بتتغير ← الكارت بيطول و٣ صفوف بتنزل كل 0.4ث.
+٣) 6.2–9.75ث: دايرة تقدّم (r 210، stroke 34) ٠→[النسبة] بنقطة منوّرة على الطرف، و٤ شيبس «+X٪ …» بتطلع من تحت وتختفي، وسطرين نتيجة تحت.
+٤) 9.75–12.55ث: ٣ نوتيفيكيشنز (980×170، radius 36) بتنزل من فوق وتتراص (الأحدث فوق)، وبعدين «إنت بس [كلمة بالأكسنت].»، وبعدين كله بيتلم لنقطة في النص.
+٥) 12.45–15ث: أيقونة التطبيق بتنط بلفّة وقوس بيترسم جواها ← بتتزق والاسم بيتمسح ← التاجلاين ← زرار «نزّل التطبيق» ← «آيفون وأندرويد».
+٦) 15–17ث: «احفظ الفيديو ده 🔖» + «واللينك في البايو 👆».
+الخط: GE SS TV Bold للتقيل، وGE SS Two Medium للعادي. الأرقام هندي (٠١٢٣). كاميرا هاند هيلد خفيفة، وتوهّج دايري بيتنفس ورا كل حاجة، وكل النقلات ببلر.
+الصوت: نوتة كاليمبا مع كل كلمة، كليك ناعم مع التوجل، نقطة مية مع كل صف، تكات مع العدّاد، خبطة مكتومة مع كل نوتيفيكيشن، باد دافي مع اللوجو.
+اعرض ستيلز على كل مشهد قبل الرندر الكامل.</pre></div>
+  <div class="eye" id="s13-prompt-b">PROMPT B · COPY IT 1:1</div><h2 class="sec">انسخ reference.mp4 طبق الأصل</h2>
+  <div class="prompt"><div class="hd"><b>PROMPT B</b><button class="copy" data-for="pb13">انسخ</button></div>
+<pre id="pb13">عندك reference.mp4 (ديمو «برومو التطبيق» من نادي المونتاج). طلّع نفس التوقيتات والمشاهد والحركات بالظبط، وطبّق «برومبت أ» على تطبيقي وعيادتي.</pre></div>
+
+  <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="memlogin" href="https://ufo-club.ufocreativeagency.workers.dev/">🔑 عضو؟ سجّل دخول من هنا</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
+  <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
+
+<div class="wrap" id="guide14" hidden>
+  <span class="pill"><i></i>ستايل 14 · كابشن التيل · Claude</span>
+  <h1>كابشن<br><em>التيل</em></h1>
+  <p class="lead">ريل ١٦ ثانية لدكتور بيتكلم: كابشن كلمة كلمة مع البق، وأيقونات تيل على جنب الوش، وكتأواي تشيك ليست، و٣ بيلز بتتراص مع كل رقم. لون واحد تيل منوّر، والجرافيك كله بالكود مع Claude Code.</p>
+  <div class="hero-v"><video src="media/style14.mp4" poster="media/style14.jpg" autoplay muted loop playsinline></video></div>
+  <p class="ai">الفيديو بالذكاء الاصطناعي</p>
+  <div class="join"><h2>دكتور ومش فاضي تعمل ده بنفسك؟</h2><p>يوفو بتصوّر وتمنتج ريلز العيادات في دبي. ابعتلنا «يوفو» على إنستجرام.</p><a class="btn" href="https://www.instagram.com/ufo.ae/" target="_blank" rel="noopener">@ufo.ae ←</a></div>
+  <div class="eye">BEFORE YOU START</div><h2 class="sec">محتاج إيه</h2><ol class="steps"><li><span class="n">1</span><div><b>Claude Code</b><small>عشان Python وffmpeg وChrome headless وWhisper).</small></div></li><li><span class="n">2</span><div><b>فيديو ليك وإنت بتتكلم بالطول</b><small>أو كليبين AI lip-sync لدكتور خيالي)، والجملة فيها رقم («٣ حاجات»).</small></div></li><li><span class="n">3</span><div><b>٣ نقط قصيرة</b><small>كلمة أو اتنين لكل نقطة).</small></div></li><li><span class="n">4</span><div><b>مؤثرات صوت</b><small>، من غير مزيكا.</small></div></li></ol>
+  <div class="locked"><div class="lic">🔒</div><h2>المونتاج ثانية بثانية وقواعد الستايل للأعضاء</h2><p>الشرح الكامل لكل ثانية في الفيديو، واللي بيخلي الستايل شيك، موجودين في صفحة الأعضاء.</p><a class="btn" href="https://ufo-club.ufocreativeagency.workers.dev/">🔑 أنا عضو، افتح الشرح</a></div>
+<div class="locked"><div class="lic">🔒</div><h2>البرومبتين والملفات للمشتركين</h2><p>برومبت أ (الستايل على شغلك) وبرومبت ب (نسخة ١:١) وملف reference.mp4 موجودين في صفحة الأعضاء.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$ مرة واحدة</a><a class="memlogin" href="https://ufo-club.ufocreativeagency.workers.dev/">🔑 عضو؟ سجّل دخول من هنا</a><small>أول ٣٠ مشترك بس · بعدهم ٣٠$ · دفعة واحدة</small></div>
+  <div class="join"><h2>عايز كل الستايلات؟</h2><p>اشترك في النادي الأساسي بـ٧$ بدل ٣٠$، دفعة واحدة، لأول ٣٠ مشترك. ٣٠ ستايل، وستايل جديد كل يوم لحد ما يكملوا.</p><a class="btn" href="https://whop.com/checkout/plan_EuWC1qaiOznQI?promoCode=CORE7" target="_blank" rel="noopener">اشترك ← ٧$</a><a class="memlogin" href="https://ufo-club.ufocreativeagency.workers.dev/">🔑 عضو؟ سجّل دخول من هنا</a><a class="btn ghost" href="#">← كل الستايلات</a></div>
+  <div class="foot"><span>UFO Creative × Claude · دبي</span><span>by Mohamed Naaomy</span></div>
+
 <script>
 document.querySelectorAll('.seats').forEach(e=>{const t=+e.dataset.taken,n=+e.dataset.total,ar=x=>x.toLocaleString('ar-EG');
  e.querySelector('.bar span').style.width=Math.max(3,t/n*100)+'%';
@@ -720,6 +765,8 @@ STYLES.push({n:9,locked:true,live:true,tile:`<a class="tile" href="#style-09"><v
 STYLES.push({n:10,live:true,tile:`<a class="tile" href="#style-10"><video src="media/style10.mp4" poster="media/style10.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">قصة من صور ثابتة<small>STYLE 10 · PHOTO STORY</small></div></a>`});
 STYLES.push({n:11,locked:true,live:true,tile:`<a class="tile" href="#style-11"><video src="media/style11.mp4" poster="media/style11.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">talking doctor classic<small>STYLE 11 · TALKING DOCTOR CLASSIC</small></div></a>`});
 STYLES.push({n:12,locked:true,live:true,tile:`<a class="tile" href="#style-12"><video src="media/style12.mp4" poster="media/style12.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">نفق الموبايلات<small>STYLE 12 · PHONE TUNNEL</small></div></a>`});
+STYLES.push({n:13,live:true,tile:`<a class="tile" href="#style-13"><video src="media/style13.mp4" poster="media/style13.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">برومو التطبيق<small>STYLE 13 · APP PROMO</small></div></a>`});
+STYLES.push({n:14,locked:true,live:true,tile:`<a class="tile" href="#style-14"><video src="media/style14.mp4" poster="media/style14.jpg" autoplay muted loop playsinline></video><span class="tag" style="position:absolute;top:10px;right:10px;background:#e0900a;color:#fff;font:700 12px Rubik;padding:3px 10px;border-radius:999px">جديد</span><div class="cap">كابشن التيل<small>STYLE 14 · TEAL CAPTIONS</small></div></a>`});
 const SOON=[];
 const TOTAL_TILES=9;
 (function(){
